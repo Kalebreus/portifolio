@@ -9,11 +9,17 @@ Portfólio pessoal de Jônatas José, desenvolvedor Full Stack Júnior. Reúne a
 - Links para LinkedIn, GitHub e currículo.
 - Navegação entre seções e layout adaptado a dispositivos móveis.
 
+## Vitrine de sites
+
+A seção `#projetos` reúne os sites publicados. Cada cartão abre o projeto em outra aba. Os filtros e o botão para ver todos os sites usam `src/js/projetos.js`. Sem JavaScript, todos os cartões ficam visíveis.
+
+Para incluir um site, duplique um link `.project-card` no `index.html`, ajuste o título, a descrição, a categoria e o endereço. Salve uma captura em WebP de 840 × 525 pixels em `src/img/projetos/` e atualize o caminho da imagem. A contagem é automática.
+
 ## Tecnologias
 
-O site é estático, construído com **HTML5 e CSS3**, e utiliza fontes do Google Fonts. Não exige instalação de dependências nem etapa de compilação.
+O site é estático, construído com **HTML5, CSS3 e JavaScript**, e utiliza fontes do Google Fonts. Não exige instalação de dependências nem etapa de compilação.
 
-As tecnologias citadas no conteúdo do portfólio representam áreas de estudo e atuação; a implementação deste site usa HTML e CSS.
+As tecnologias citadas no conteúdo do portfólio representam áreas de estudo e atuação; a implementação deste site usa HTML, CSS e JavaScript.
 
 ## Executar localmente
 
@@ -42,7 +48,8 @@ portifolio/
 ├── index.html        # Conteúdo e estrutura da página
 ├── src/
 │   ├── css/          # Estilos e reset
-│   └── img/          # Imagens do portfólio
+│   ├── img/          # Imagens do portfólio
+│   └── js/           # Filtros e controles da vitrine
 └── README.md
 ```
 

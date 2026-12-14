@@ -10,15 +10,18 @@
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="./src/css/reset.css">
     <link rel="stylesheet" href="./src/css/style.css">
+    <link rel="stylesheet" href="./src/css/projetos.css">
+    <script src="./src/js/projetos.js" defer></script>
     <title>Jônatas José | Desenvolvedor Full Stack</title>
 </head>
 <body>
     <header class="site-header">
         <a class="wordmark" href="#inicio" aria-label="Jônatas José, início">JJ<span>.</span></a>
         <nav class="navigation" aria-label="Navegação principal">
+            <a href="#projetos">Projetos</a>
             <a href="#sobre">Sobre</a>
-            <a href="#tecnologias">Tecnologias</a>
-            <a class="nav-contact" href="#contato">Vamos conversar <span aria-hidden="true">↗</span></a>
+            <a class="nav-tech" href="#tecnologias">Tecnologias</a>
+            <a class="nav-contact" href="#contato">Vamos conversar <span class="link-arrow" aria-hidden="true"></span></a>
         </nav>
     </header>
 
@@ -30,13 +33,13 @@
                 <p class="hero-lede">Transformo ideias em experiências digitais simples, funcionais e bem construídas.</p>
                 <p class="hero-description">Desenvolvedor em formação contínua, com prática em aplicações web e interesse em criar soluções que façam a diferença no dia a dia.</p>
                 <div class="hero-actions">
-                    <a class="button button-primary" href="https://www.linkedin.com/in/dev-jonatas-jos%C3%A9-dos-santos-593b95398/" target="_blank" rel="noopener noreferrer">Entre em contato <span aria-hidden="true">↗</span></a>
-                    <a class="button button-quiet" href="https://drive.google.com/file/d/19SwOhODd0klrQ3hnztDNCu-46BNVcasp/view?usp=sharing" target="_blank" rel="noopener noreferrer">Ver currículo <span aria-hidden="true">↗</span></a>
+                    <a class="button button-primary" href="#projetos">Ver meus sites <span aria-hidden="true">↓</span></a>
+                    <a class="button button-quiet" href="https://drive.google.com/file/d/19SwOhODd0klrQ3hnztDNCu-46BNVcasp/view?usp=sharing" target="_blank" rel="noopener noreferrer">Ver currículo <span class="link-arrow" aria-hidden="true"></span></a>
                 </div>
                 <div class="social-links" aria-label="Redes sociais">
-                    <a href="https://github.com/Kalebreus" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+                    <a href="https://github.com/Kalebreus" target="_blank" rel="noopener noreferrer">GitHub <span class="link-arrow" aria-hidden="true"></span></a>
                     <span aria-hidden="true" class="social-divider">/</span>
-                    <a href="https://www.linkedin.com/in/dev-jonatas-jos%C3%A9-dos-santos-593b95398/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+                    <a href="https://www.linkedin.com/in/dev-jonatas-jos%C3%A9-dos-santos-593b95398/" target="_blank" rel="noopener noreferrer">LinkedIn <span class="link-arrow" aria-hidden="true"></span></a>
                 </div>
             </div>
 
@@ -47,12 +50,232 @@
                 <div class="art-caption"><span>01</span> APRENDER · CONSTRUIR · EVOLUIR</div>
                 <div class="art-orbit" aria-hidden="true"></div>
             </div>
-            <a class="scroll-cue" href="#sobre"><span aria-hidden="true">↓</span> Role para conhecer</a>
+            <a class="scroll-cue" href="#projetos"><span aria-hidden="true">↓</span> Explorar projetos</a>
+        </section>
+
+        <section class="projects section-shell" id="projetos" aria-labelledby="projects-title">
+          <div class="section-heading projects-heading">
+            <div>
+              <p class="section-index">01 / PROJETOS</p>
+              <h2 id="projects-title">Sites que <span>criei.</span></h2>
+            </div>
+            <a class="project-source" href="https://github.com/Kalebreus?tab=repositories" target="_blank" rel="noopener noreferrer"><b>Ver código no </b>GitHub <span class="link-arrow" aria-hidden="true"></span></a>
+          </div>
+          <div class="project-toolbar" hidden>
+            <div class="project-filters" role="group" aria-label="Filtrar sites por categoria">
+              <button type="button" aria-pressed="true" data-filter="Todos">Todos</button>
+              <button type="button" aria-pressed="false" data-filter="Lojas">Lojas</button>
+              <button type="button" aria-pressed="false" data-filter="Serviços">Serviços</button>
+              <button type="button" aria-pressed="false" data-filter="Criativos">Criativos</button>
+              <button type="button" aria-pressed="false" data-filter="Educação">Educação</button>
+              <button type="button" aria-pressed="false" data-filter="Pessoais">Pessoais</button>
+            </div>
+            <span class="project-count" role="status"></span>
+          </div>
+          <span id="new-tab" hidden>Abre em nova aba.</span>
+          <div class="project-grid" id="project-grid">
+            <a class="project-card" aria-describedby="new-tab" data-category="Criativos" href="https://roteiro-estudio-76.aromaticearth4.chatgpt.site/" target="_blank" rel="noopener noreferrer">
+              <img src="./src/img/projetos/roteiro-estudio-76.webp" width="840" height="525" loading="lazy" alt="">
+              <div class="project-copy">
+                <h3>Be Author</h3>
+                <p>Estúdio de roteiros</p>
+                <span class="link-arrow" aria-hidden="true"></span>
+              </div>
+            </a>
+            <a class="project-card" aria-describedby="new-tab" data-category="Serviços" href="https://boulevard-residences.aromaticearth4.chatgpt.site/" target="_blank" rel="noopener noreferrer">
+              <img src="./src/img/projetos/boulevard-residences.webp" width="840" height="525" loading="lazy" alt="">
+              <div class="project-copy">
+                <h3>Boulevard à Beira-Mar</h3>
+                <p>Visita imobiliária em 3D</p>
+                <span class="link-arrow" aria-hidden="true"></span>
+              </div>
+            </a>
+            <a class="project-card" aria-describedby="new-tab" data-category="Lojas" href="https://charge-games-vitrine.aromaticearth4.chatgpt.site/" target="_blank" rel="noopener noreferrer">
+              <img src="./src/img/projetos/charge-games-vitrine.webp" width="840" height="525" loading="lazy" alt="">
+              <div class="project-copy">
+                <h3>Charge Games</h3>
+                <p>Games e colecionáveis</p>
+                <span class="link-arrow" aria-hidden="true"></span>
+              </div>
+            </a>
+            <a class="project-card" aria-describedby="new-tab" data-category="Serviços" href="https://atelier-aurora-cabelos.aromaticearth4.chatgpt.site/" target="_blank" rel="noopener noreferrer">
+              <img src="./src/img/projetos/atelier-aurora-cabelos.webp" width="840" height="525" loading="lazy" alt="">
+              <div class="project-copy">
+                <h3>Atelier Aurora</h3>
+                <p>Estúdio de beleza</p>
+                <span class="link-arrow" aria-hidden="true"></span>
+              </div>
+            </a>
+            <a class="project-card" aria-describedby="new-tab" data-category="Criativos" href="https://gold-packs-club.aromaticearth4.chatgpt.site/" target="_blank" rel="noopener noreferrer">
+              <img src="./src/img/projetos/gold-packs-club.webp" width="840" height="525" loading="lazy" alt="">
+              <div class="project-copy">
+                <h3>Gold Packs</h3>
+                <p>Comunidade de colecionadores</p>
+                <span class="link-arrow" aria-hidden="true"></span>
+              </div>
+            </a>
+            <a class="project-card" aria-describedby="new-tab" data-category="Lojas" href="https://kalebreus.github.io/boas-memorias/" target="_blank" rel="noopener noreferrer">
+              <img src="./src/img/projetos/boas-memorias.webp" width="840" height="525" loading="lazy" alt="">
+              <div class="project-copy">
+                <h3>Boas Memórias</h3>
+                <p>Marketplace de brinquedos</p>
+                <span class="link-arrow" aria-hidden="true"></span>
+              </div>
+            </a>
+            <a class="project-card" aria-describedby="new-tab" data-category="Criativos" href="https://kalebreus.github.io/portifolio/syntaxwear-cinematic/" target="_blank" rel="noopener noreferrer">
+              <img src="./src/img/projetos/portifolio-syntaxwear-cinematic.webp" width="840" height="525" loading="lazy" alt="">
+              <div class="project-copy">
+                <h3>SyntaxWear AERO/01</h3>
+                <p>Experiência de produto</p>
+                <span class="link-arrow" aria-hidden="true"></span>
+              </div>
+            </a>
+            <a class="project-card" aria-describedby="new-tab" data-category="Serviços" href="https://tooth-lady-dental-studio.aromaticearth4.chatgpt.site/" target="_blank" rel="noopener noreferrer">
+              <img src="./src/img/projetos/tooth-lady-dental-studio.webp" width="840" height="525" loading="lazy" alt="">
+              <div class="project-copy">
+                <h3>Tooth Lady</h3>
+                <p>Clínica odontológica</p>
+                <span class="link-arrow" aria-hidden="true"></span>
+              </div>
+            </a>
+            <a class="project-card" aria-describedby="new-tab" data-category="Educação" href="https://kalebreus.github.io/Dev-Trilha/" target="_blank" rel="noopener noreferrer">
+              <img src="./src/img/projetos/Dev-Trilha.webp" width="840" height="525" loading="lazy" alt="">
+              <div class="project-copy">
+                <h3>DevTrilha</h3>
+                <p>JavaScript e API do GitHub</p>
+                <span class="link-arrow" aria-hidden="true"></span>
+              </div>
+            </a>
+            <a class="project-card" aria-describedby="new-tab" data-category="Lojas" href="https://kalebreus.github.io/dragonsnikers/" target="_blank" rel="noopener noreferrer">
+              <img src="./src/img/projetos/dragonsnikers.webp" width="840" height="525" loading="lazy" alt="">
+              <div class="project-copy">
+                <h3>Dragonsnikers</h3>
+                <p>Loja de tênis</p>
+                <span class="link-arrow" aria-hidden="true"></span>
+              </div>
+            </a>
+            <a class="project-card" aria-describedby="new-tab" data-category="Serviços" href="https://maos-de-ouro-barbearia-demo.aromaticearth4.chatgpt.site/" target="_blank" rel="noopener noreferrer">
+              <img src="./src/img/projetos/maos-de-ouro-barbearia-demo.webp" width="840" height="525" loading="lazy" alt="">
+              <div class="project-copy">
+                <h3>Mãos de Ouro</h3>
+                <p>Barbearia e agendamento</p>
+                <span class="link-arrow" aria-hidden="true"></span>
+              </div>
+            </a>
+            <a class="project-card" aria-describedby="new-tab" data-category="Criativos" href="https://kalebreus.github.io/aula-tabela/" target="_blank" rel="noopener noreferrer">
+              <img src="./src/img/projetos/aula-tabela.webp" width="840" height="525" loading="lazy" alt="">
+              <div class="project-copy">
+                <h3>Meu Universo</h3>
+                <p>Galeria de personagens autorais</p>
+                <span class="link-arrow" aria-hidden="true"></span>
+              </div>
+            </a>
+            <a class="project-card" aria-describedby="new-tab" data-category="Lojas" href="https://kalebreus.github.io/terminal-estudo/" target="_blank" rel="noopener noreferrer">
+              <img src="./src/img/projetos/terminal-estudo.webp" width="840" height="525" loading="lazy" alt="">
+              <div class="project-copy">
+                <h3>Arquivo Geek</h3>
+                <p>Personagens e colecionáveis</p>
+                <span class="link-arrow" aria-hidden="true"></span>
+              </div>
+            </a>
+            <a class="project-card" aria-describedby="new-tab" data-category="Criativos" href="https://kalebreus.github.io/gold-packs/" target="_blank" rel="noopener noreferrer">
+              <img src="./src/img/projetos/gold-packs.webp" width="840" height="525" loading="lazy" alt="">
+              <div class="project-copy">
+                <h3>Gold Packs Collectors</h3>
+                <p>Cofre de cartas e abertura de pacotes</p>
+                <span class="link-arrow" aria-hidden="true"></span>
+              </div>
+            </a>
+            <a class="project-card" aria-describedby="new-tab" data-category="Educação" href="https://laboratorio-n8n-aula.aromaticearth4.chatgpt.site/" target="_blank" rel="noopener noreferrer">
+              <img src="./src/img/projetos/laboratorio-n8n-aula.webp" width="840" height="525" loading="lazy" alt="">
+              <div class="project-copy">
+                <h3>Laboratório n8n</h3>
+                <p>Webhooks e requisições HTTP</p>
+                <span class="link-arrow" aria-hidden="true"></span>
+              </div>
+            </a>
+            <a class="project-card" aria-describedby="new-tab" data-category="Educação" href="https://kalebreus.github.io/fluxo-pronto-n8n/" target="_blank" rel="noopener noreferrer">
+              <img src="./src/img/projetos/fluxo-pronto-n8n.webp" width="840" height="525" loading="lazy" alt="">
+              <div class="project-copy">
+                <h3>Fluxo Pronto</h3>
+                <p>Automação com n8n</p>
+                <span class="link-arrow" aria-hidden="true"></span>
+              </div>
+            </a>
+            <a class="project-card" aria-describedby="new-tab" data-category="Educação" href="https://kalebreus.github.io/curso-nextjs/" target="_blank" rel="noopener noreferrer">
+              <img src="./src/img/projetos/curso-nextjs.webp" width="840" height="525" loading="lazy" alt="">
+              <div class="project-copy">
+                <h3>Next.js na prática</h3>
+                <p>DevAula · Trilha de desenvolvimento</p>
+                <span class="link-arrow" aria-hidden="true"></span>
+              </div>
+            </a>
+            <a class="project-card" aria-describedby="new-tab" data-category="Educação" href="https://kalebreus.github.io/iniciando-nextjs/" target="_blank" rel="noopener noreferrer">
+              <img src="./src/img/projetos/iniciando-nextjs.webp" width="840" height="525" loading="lazy" alt="">
+              <div class="project-copy">
+                <h3>Primeiro projeto Next.js</h3>
+                <p>DevAula · Configuração inicial</p>
+                <span class="link-arrow" aria-hidden="true"></span>
+              </div>
+            </a>
+            <a class="project-card" aria-describedby="new-tab" data-category="Educação" href="https://kalebreus.github.io/rotas-nextjs/" target="_blank" rel="noopener noreferrer">
+              <img src="./src/img/projetos/rotas-nextjs.webp" width="840" height="525" loading="lazy" alt="">
+              <div class="project-copy">
+                <h3>Rotas e navegação</h3>
+                <p>DevAula · App Router</p>
+                <span class="link-arrow" aria-hidden="true"></span>
+              </div>
+            </a>
+            <a class="project-card" aria-describedby="new-tab" data-category="Educação" href="https://kalebreus.github.io/renderizacao-nextjs/" target="_blank" rel="noopener noreferrer">
+              <img src="./src/img/projetos/renderizacao-nextjs.webp" width="840" height="525" loading="lazy" alt="">
+              <div class="project-copy">
+                <h3>Métodos de renderização</h3>
+                <p>DevAula · CSR, SSR, SSG e ISR</p>
+                <span class="link-arrow" aria-hidden="true"></span>
+              </div>
+            </a>
+            <a class="project-card" aria-describedby="new-tab" data-category="Educação" href="https://kalebreus.github.io/componentes-nextjs/" target="_blank" rel="noopener noreferrer">
+              <img src="./src/img/projetos/componentes-nextjs.webp" width="840" height="525" loading="lazy" alt="">
+              <div class="project-copy">
+                <h3>Client e Server Components</h3>
+                <p>DevAula · Componentes React</p>
+                <span class="link-arrow" aria-hidden="true"></span>
+              </div>
+            </a>
+            <a class="project-card" aria-describedby="new-tab" data-category="Pessoais" href="https://kalebreus.github.io/portfolio-one-piece/" target="_blank" rel="noopener noreferrer">
+              <img src="./src/img/projetos/portfolio-one-piece.webp" width="840" height="525" loading="lazy" alt="">
+              <div class="project-copy">
+                <h3>Grand Line</h3>
+                <p>Portfólio temático de One Piece</p>
+                <span class="link-arrow" aria-hidden="true"></span>
+              </div>
+            </a>
+            <a class="project-card" aria-describedby="new-tab" data-category="Pessoais" href="https://kalebreus.github.io/Kalebreus/" target="_blank" rel="noopener noreferrer">
+              <img src="./src/img/projetos/Kalebreus.webp" width="840" height="525" loading="lazy" alt="">
+              <div class="project-copy">
+                <h3>Kalebreus</h3>
+                <p>Perfil de desenvolvedor no GitHub</p>
+                <span class="link-arrow" aria-hidden="true"></span>
+              </div>
+            </a>
+          </div>
+          <button type="button" class="project-more" aria-controls="project-grid" aria-expanded="false" hidden></button>
+          <details class="project-archive">
+            <summary>Primeiros estudos</summary>
+            <p>Estas versões antigas ainda estão online, mas algumas imagens e funções estão indisponíveis.</p>
+            <ul>
+              <li><a href="https://kalebreus.github.io/teste-01/" target="_blank" rel="noopener noreferrer">Galeria de personagens <span class="link-arrow" aria-hidden="true"></span></a></li>
+              <li><a href="https://kalebreus.github.io/gold-packs/index.old.html" target="_blank" rel="noopener noreferrer">Magick IA <span class="link-arrow" aria-hidden="true"></span></a></li>
+              <li><a href="https://kalebreus.github.io/teste-20/index%20.html" target="_blank" rel="noopener noreferrer">Miniportfólio front-end <span class="link-arrow" aria-hidden="true"></span></a></li>
+              <li><a href="https://kalebreus.github.io/mini-repositorio-dev-jonatas/portfilio/" target="_blank" rel="noopener noreferrer">Miniportfólio full stack <span class="link-arrow" aria-hidden="true"></span></a></li>
+              <li><a href="https://kalebreus.github.io/repositorio-curriculo/" target="_blank" rel="noopener noreferrer">Currículo interativo <span class="link-arrow" aria-hidden="true"></span></a></li>
+            </ul>
+          </details>
         </section>
 
         <section class="about section-shell" id="sobre" aria-labelledby="about-title">
             <div class="section-heading">
-                <p class="section-index">01 / SOBRE</p>
+                <p class="section-index">02 / SOBRE</p>
                 <h2 id="about-title">Código com propósito.<br><span>Curiosidade sem limite.</span></h2>
             </div>
             <div class="about-content">
@@ -64,7 +287,7 @@
 
         <section class="tech section-shell" id="tecnologias" aria-labelledby="tech-title">
             <div class="section-heading compact-heading">
-                <p class="section-index">02 / FERRAMENTAS</p>
+                <p class="section-index">03 / FERRAMENTAS</p>
                 <h2 id="tech-title">Tecnologias que <span>exploro.</span></h2>
             </div>
             <div class="tech-grid">
@@ -96,13 +319,13 @@
         </section>
 
         <section class="contact section-shell" id="contato" aria-labelledby="contact-title">
-            <p class="section-index">03 / CONTATO</p>
+            <p class="section-index">04 / CONTATO</p>
             <div class="contact-row">
                 <div>
                     <h2 id="contact-title">Vamos construir<br><span>algo legal juntos?</span></h2>
                     <p>Estou aberto a conversas, oportunidades e novos desafios.</p>
                 </div>
-                <a class="contact-link" href="https://www.linkedin.com/in/dev-jonatas-jos%C3%A9-dos-santos-593b95398/" target="_blank" rel="noopener noreferrer" aria-label="Fale comigo pelo LinkedIn">Fale comigo <span aria-hidden="true">↗</span></a>
+                <a class="contact-link" href="https://www.linkedin.com/in/dev-jonatas-jos%C3%A9-dos-santos-593b95398/" target="_blank" rel="noopener noreferrer" aria-label="Fale comigo pelo LinkedIn">Fale comigo <span class="link-arrow" aria-hidden="true"></span></a>
             </div>
         </section>
     </main>
