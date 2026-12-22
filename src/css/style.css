@@ -647,7 +647,7 @@ a:focus-visible {
     font-size: .85rem;
 }
 
-.cert-card div {
+.cert-card div:not(.frontend-info) {
     display: flex;
     justify-content: space-between;
     margin-top: 18px;
@@ -675,15 +675,17 @@ a:focus-visible {
 
 .cert-frontend {
     grid-column: 1 / -1;
-    display: flex;
-    flex-wrap: wrap;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     align-items: center;
-    justify-content: space-between;
-    gap: 8px 20px;
-    padding: 24px;
+    gap: 20px 56px;
 }
 
 .cert-frontend h3 {
     color: var(--accent);
-    margin: 0;
+    margin-top: 0;
+}
+
+@media (max-width: 640px) {
+    .cert-frontend { grid-template-columns: 1fr; }
 }
