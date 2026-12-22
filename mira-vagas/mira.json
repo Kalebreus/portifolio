@@ -1,0 +1,120 @@
+{
+  "name": "Mira • Novas vagas",
+  "nodes": [
+    {
+      "name": "Webhook",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "69d56572-ce2b-482a-b4d9-e3d52c70468b",
+        "responseMode": "lastNode",
+        "responseData": "firstEntryJson",
+        "options": {
+          "allowedOrigins": "https://kalebreus.github.io"
+        }
+      },
+      "id": "d74e7473-47a9-4e79-a811-15131d5c4b56",
+      "position": [
+        0,
+        0
+      ],
+      "webhookId": "69d56572-ce2b-482a-b4d9-e3d52c70468b"
+    },
+    {
+      "name": "Diário",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "days",
+              "daysInterval": 1,
+              "triggerAtHour": 8,
+              "triggerAtMinute": 0
+            }
+          ]
+        }
+      },
+      "id": "5ec6e870-e6bf-466e-a1f5-cb6e06d11df8",
+      "position": [
+        0,
+        200
+      ]
+    },
+    {
+      "name": "Vagas",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "parameters": {
+        "url": "https://raw.githubusercontent.com/Kalebreus/portifolio/main/mira-vagas/vagas.json",
+        "options": {
+          "response": {
+            "response": {
+              "responseFormat": "json"
+            }
+          }
+        }
+      },
+      "id": "2ebcb0c7-fd12-4a6b-85a4-7480b2adbf6c",
+      "position": [
+        260,
+        100
+      ]
+    },
+    {
+      "name": "Filtrar",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "parameters": {
+        "jsCode": "const rotina = {cargo:'',local:'',modalidade:''}\nconst data=$input.first().json\nlet manual=false, f=rotina\nif ($('Webhook').isExecuted) {manual=true;f=$('Webhook').first().json.body}\nconst clean=s=>s.toLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').trim()\nfunction matches(j,f){\n const [role,city,mode,company]=f.map(clean)\n const text=clean(j.title+' '+j.place)\n return role.split(/\\s+/).every(t=>clean(j.title+' '+j.company).includes(t))&&clean(j.place).includes(city)&&(!company||company===clean(j.company))&&(!mode||({remoto:/remot|home office/,hibrido:/hybrid|hibrid/,presencial:/presencial|on.site|in.office/})[mode]?.test(text))\n}\n\nlet jobs=data.jobs.filter(j=>matches(j,[f.cargo||'',f.local||'',f.modalidade||'','']))\nif(!manual){\nconst state=$getWorkflowStaticData('global')\nconst seen=new Set(state.seen||[])\nstate.seen=jobs.map(j=>j.url)\njobs=jobs.filter(j=>!seen.has(j.url))\n}\nreturn [{json:{time:data.time,total:jobs.length,jobs}}]"
+      },
+      "id": "39f3d762-33db-4948-81e9-b8752d95304b",
+      "position": [
+        520,
+        100
+      ]
+    }
+  ],
+  "connections": {
+    "Webhook": {
+      "main": [
+        [
+          {
+            "node": "Vagas",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Diário": {
+      "main": [
+        [
+          {
+            "node": "Vagas",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Vagas": {
+      "main": [
+        [
+          {
+            "node": "Filtrar",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "America/Sao_Paulo"
+  },
+  "active": false
+}
