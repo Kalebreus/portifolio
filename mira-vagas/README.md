@@ -1,7 +1,7 @@
-# Mira
+# Mira Dev
 [Abrir painel](https://kalebreus.github.io/portifolio/mira-vagas/)
 
-O GitHub Actions executa coleta.py a cada seis horas, no minuto 17 UTC, sujeito à fila do GitHub. Também aceita execução manual em Actions → Mira - atualizar vagas. A coleta lê os anúncios públicos de Stone, Wellhub, VTEX e Wildlife Studios no Greenhouse. Se uma consulta falhar, mantém a última base. O painel consulta o JSON da main ao abrir e a cada 15 minutos. Na ausência da fonte principal, usa a cópia do último deploy. A data do anúncio usa a primeira publicação ou a atualização disponível.
+O GitHub Actions executa coleta.py a cada 24 horas, às 09h17 UTC (06h17 em Brasília), sujeito à fila do GitHub. Também aceita execução manual em Actions → Mira Dev - atualizar vagas. A coleta lê os anúncios públicos de Canonical, Datadog, Elastic, GitLab, Stripe, Stone, Wellhub, VTEX e Wildlife Studios no Greenhouse. Se uma consulta falhar, mantém os últimos dados daquela empresa e sinaliza a falha. O painel consulta o JSON da main ao abrir e a cada 15 minutos. Na ausência da fonte principal, usa a cópia do último deploy. A data do anúncio usa a primeira publicação ou a atualização disponível.
 
 Filtros, salvas e candidaturas ficam no navegador. Marcar uma candidatura apenas registra o envio feito por você. Os portais adicionais abrem buscas externas.
 

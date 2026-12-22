@@ -1,5 +1,5 @@
 {
-  "name": "Mira • Novas vagas",
+  "name": "Mira Dev • Novas vagas",
   "nodes": [
     {
       "name": "Webhook",
@@ -68,7 +68,7 @@
       "type": "n8n-nodes-base.code",
       "typeVersion": 2,
       "parameters": {
-        "jsCode": "const rotina = {cargo:'',local:'',modalidade:''}\nconst data=$input.first().json\nlet manual=false, f=rotina\nif ($('Webhook').isExecuted) {manual=true;f=$('Webhook').first().json.body}\nconst clean=s=>s.toLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').trim()\nfunction matches(j,f){\n const [role,city,mode,company]=f.map(clean)\n const text=clean(j.title+' '+j.place)\n return role.split(/\\s+/).every(t=>clean(j.title+' '+j.company).includes(t))&&clean(j.place).includes(city)&&(!company||company===clean(j.company))&&(!mode||({remoto:/remot|home office/,hibrido:/hybrid|hibrid/,presencial:/presencial|on.site|in.office/})[mode]?.test(text))\n}\n\nlet jobs=data.jobs.filter(j=>matches(j,[f.cargo||'',f.local||'',f.modalidade||'','']))\nif(!manual){\nconst state=$getWorkflowStaticData('global')\nconst seen=new Set(state.seen||[])\nstate.seen=jobs.map(j=>j.url)\njobs=jobs.filter(j=>!seen.has(j.url))\n}\nreturn [{json:{time:data.time,total:jobs.length,jobs}}]"
+        "jsCode": "const rotina = {cargo:'',local:'',modalidade:''}\nconst data=$input.first().json\nlet manual=false, f=rotina\nif ($('Webhook').isExecuted) {manual=true;f=$('Webhook').first().json.body}\nconst clean=s=>s.toLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').trim()\nfunction matches(j,f){\n const [role,city,mode,company]=f.map(clean)\n const text=clean(j.title+' '+j.place)\n return role.split(/\\s+/).every(t=>clean(j.title+' '+j.company).includes(t))&&clean(j.place).includes(city)&&(!company||company===clean(j.company))&&(!mode||(mode==='worldwide'?/worldwide|anywhere in the world/.test(clean(j.place)):({remoto:/remot|home office|home based|worldwide/,hibrido:/hybrid|hibrid/,presencial:/presencial|on.site|in.office/})[mode]?.test(text)))\n}\nlet jobs=data.jobs.filter(j=>matches(j,[f.cargo||'',f.local||'',f.modalidade||'','']))\nif(!manual){\nconst state=$getWorkflowStaticData('global')\nconst seen=new Set(state.seen||[])\nstate.seen=jobs.map(j=>j.url)\njobs=jobs.filter(j=>!seen.has(j.url))\n}\nreturn [{json:{time:data.time,total:jobs.length,jobs}}]"
       },
       "id": "39f3d762-33db-4948-81e9-b8752d95304b",
       "position": [

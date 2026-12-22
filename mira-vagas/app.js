@@ -9,12 +9,12 @@ const clean=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').t
 function matches(j,f){
  const [role,city,mode,company]=f.map(clean)
  const text=clean(j.title+' '+j.place)
- return role.split(/\s+/).every(t=>clean(j.title+' '+j.company).includes(t))&&clean(j.place).includes(city)&&(!company||company===clean(j.company))&&(!mode||({remoto:/remot|home office/,hibrido:/hybrid|hibrid/,presencial:/presencial|on.site|in.office/})[mode]?.test(text))
+ return role.split(/\s+/).every(t=>clean(j.title+' '+j.company).includes(t))&&clean(j.place).includes(city)&&(!company||company===clean(j.company))&&(!mode||(mode==='worldwide'?/worldwide|anywhere in the world/.test(clean(j.place)):({remoto:/remot|home office|home based|worldwide/,hibrido:/hybrid|hibrid/,presencial:/presencial|on.site|in.office/})[mode]?.test(text)))
 }
 const feed='https://raw.githubusercontent.com/Kalebreus/portifolio/main/mira-vagas/vagas.json'
 let remote=[],jobs=[],tab=0,limit=15,loaded=false
 const el=(tag,text,cls='')=>{const e=document.createElement(tag);e.textContent=text;e.className=cls;return e}
-const brands={'Stone':['S','#077b50'],'Wellhub':['W','#9232b8'],'VTEX':['V','#cf1558'],'Wildlife Studios':['WS','#234a7d']}
+const brands={Canonical:['C','#b94016'],GitLab:['GL','#833d95'],Datadog:['DD','#632ca6'],Elastic:['E','#006878'],Stripe:['S','#5348cb'],'Stone':['S','#077b50'],'Wellhub':['W','#9232b8'],'VTEX':['V','#cf1558'],'Wildlife Studios':['WS','#234a7d']}
 function render(t){
  tab=t
  document.querySelectorAll('nav button').forEach((b,i)=>b.classList.toggle('active',[0,2,3,1][i]===t))
@@ -57,13 +57,13 @@ function render(t){
 }
 $('clear').onclick=()=>{fields.forEach(e=>e.tagName==='SELECT'?e.selectedIndex=0:e.value='');save('filters',[]);render(tab)}
 $('search').onsubmit=e=>{e.preventDefault();limit=15;render(0);$('list').scrollIntoView()}
-function valid(j){return Object.hasOwn(brands,j.company)&&/^https:\/\/([\w-]+\.)*greenhouse\.io\//.test(j.url)&&typeof j.title==='string'&&typeof j.place==='string'}
+function valid(j){return Object.hasOwn(brands,j.company)&&/^https:\/\/(?:([\w-]+\.)*greenhouse\.io|stripe\.com|careers\.datadoghq\.com|jobs\.elastic\.co)\//.test(j.url)&&typeof j.title==='string'&&typeof j.place==='string'}
 async function refresh(){
  for(const url of [feed,'vagas.json'])try{
  const r=await fetch(url,{cache:'no-store',signal:AbortSignal.timeout(10000)}),data=await r.json()
  const next=data.jobs.filter(valid)
  if(!next.length)continue
- jobs=next;loaded=true;$('sync').textContent='● Coleta de '+new Date(data.time).toLocaleString('pt-BR',{dateStyle:'short',timeStyle:'short'})+(url===feed?'':' · cópia local')
+ jobs=next;loaded=true;$('sync').textContent='● Coleta de '+new Date(data.time).toLocaleString('pt-BR',{dateStyle:'short',timeStyle:'short'})+(url===feed?'':' · cópia local')+(data.stale?.length?' · Sem atualização: '+data.stale.join(', '):'')
  if(tab!==4)render(tab);return
  }catch{}
  $('sync').textContent='Sem conexão com a base. Tente recarregar.';loaded=true;render(tab)
