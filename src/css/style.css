@@ -672,3 +672,18 @@ a:focus-visible {
 @media (max-width: 390px) {
     .navigation .nav-cert { display: none; }
 }
+
+.cert-frontend {
+    grid-column: 1 / -1;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px 20px;
+    padding: 24px;
+}
+
+.cert-frontend h3 {
+    color: var(--accent);
+    margin: 0;
+}
