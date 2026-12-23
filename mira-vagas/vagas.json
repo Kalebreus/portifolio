@@ -1,6 +1,6 @@
 {
   "stale": [],
-  "time": "2026-12-22T16:53:53.179356+00:00",
+  "time": "2026-12-23T16:41:21.234119+00:00",
   "jobs": [
     {
       "company": "Stone",
@@ -207,6 +207,13 @@
     },
     {
       "company": "Stone",
+      "title": "Agente Stone - Consultor(a) Comercial Externo | Ji-Paraná/RO",
+      "place": "Ji-Parana, Rondonia, Brasil",
+      "url": "https://job-boards.greenhouse.io/stone/jobs/8240581003",
+      "date": "2026-12-22T15:21:18-05:00"
+    },
+    {
+      "company": "Stone",
       "title": "Agente Stone - Consultor(a) Comercial Externo | João  Pessoa/PB",
       "place": "Joao Pessoa, Paraiba, Brasil",
       "url": "https://job-boards.greenhouse.io/stone/jobs/7991481003",
@@ -333,13 +340,6 @@
     },
     {
       "company": "Stone",
-      "title": "Agente Stone - Consultor(a) Comercial Externo | Rio Verde/GO",
-      "place": "Rio Verde, Goias, Brasil",
-      "url": "https://job-boards.greenhouse.io/stone/jobs/8240711003",
-      "date": "2026-12-21T12:05:12-05:00"
-    },
-    {
-      "company": "Stone",
       "title": "Agente Stone - Consultor (a) Comercial Externo | Santo  André/SP",
       "place": "Santo Andre, Sao Paulo, Brasil",
       "url": "https://job-boards.greenhouse.io/stone/jobs/8209556003",
@@ -428,6 +428,13 @@
       "place": "Tres Coracoes, Minas Gerais, Brasil",
       "url": "https://job-boards.greenhouse.io/stone/jobs/7994687003",
       "date": "2026-09-14T14:33:40-04:00"
+    },
+    {
+      "company": "Stone",
+      "title": "Agente Stone - Consultor (a) Comercial Externo |  Uberlândia/MG",
+      "place": "Uberlandia, Minas Gerais, Brasil",
+      "url": "https://job-boards.greenhouse.io/stone/jobs/8215565003",
+      "date": "2026-11-24T14:11:34-05:00"
     },
     {
       "company": "Stone",
@@ -1152,6 +1159,13 @@
     },
     {
       "company": "Stone",
+      "title": "Executivo(a) Comercial Externo | Salvador/BA",
+      "place": "Salvador, Bahia, Brasil",
+      "url": "https://job-boards.greenhouse.io/stone/jobs/7991274003",
+      "date": "2026-09-10T10:36:21-04:00"
+    },
+    {
+      "company": "Stone",
       "title": "Executivo(a) Comercial Externo | Teresina/PI",
       "place": "Teresina, Piaui, Brasil",
       "url": "https://job-boards.greenhouse.io/stone/jobs/8219927003",
@@ -1322,8 +1336,8 @@
       "company": "Stone",
       "title": "SOFTWARE ENGINEER Pleno C#",
       "place": "Remoto",
-      "url": "https://job-boards.greenhouse.io/stone/jobs/8238787003",
-      "date": "2026-12-21T15:17:02-05:00"
+      "url": "https://job-boards.greenhouse.io/stone/jobs/8238789003",
+      "date": "2026-12-21T13:28:29-05:00"
     },
     {
       "company": "Stone",
@@ -1336,8 +1350,8 @@
       "company": "Stone",
       "title": "SOFTWARE ENGINEER Pleno C#",
       "place": "Remoto",
-      "url": "https://job-boards.greenhouse.io/stone/jobs/8238789003",
-      "date": "2026-12-21T13:28:29-05:00"
+      "url": "https://job-boards.greenhouse.io/stone/jobs/8238787003",
+      "date": "2026-12-21T15:17:02-05:00"
     },
     {
       "company": "Stone",
@@ -1384,16 +1398,16 @@
     {
       "company": "Stone",
       "title": "[Vaga Temporária] Auxiliar de Atendimento Logístico | CNH A (Moto) | ABC/SP",
-      "place": "Sao Bernardo Do Campo, Sao Paulo, Brasil",
-      "url": "https://job-boards.greenhouse.io/stone/jobs/7964426003",
-      "date": "2026-08-24T14:29:40-04:00"
+      "place": "São Caetano Do Sul, São Paulo, Brasil",
+      "url": "https://job-boards.greenhouse.io/stone/jobs/7981885003",
+      "date": "2026-08-31T12:09:11-04:00"
     },
     {
       "company": "Stone",
       "title": "[Vaga Temporária] Auxiliar de Atendimento Logístico | CNH A (Moto) | ABC/SP",
-      "place": "São Caetano Do Sul, São Paulo, Brasil",
-      "url": "https://job-boards.greenhouse.io/stone/jobs/7981885003",
-      "date": "2026-08-31T12:09:11-04:00"
+      "place": "Sao Bernardo Do Campo, Sao Paulo, Brasil",
+      "url": "https://job-boards.greenhouse.io/stone/jobs/7964426003",
+      "date": "2026-08-24T14:29:40-04:00"
     },
     {
       "company": "Stone",
@@ -1580,7 +1594,7 @@
     {
       "company": "Wellhub",
       "title": "Client Success Account Manager",
-      "place": "Brazil (Belo Horizonte - Hybrid)",
+      "place": "Brazil (Belo Horizonte/Região Metropolitana - Hybrid)",
       "url": "https://job-boards.greenhouse.io/gympass/jobs/8764429002",
       "date": "2026-09-02T11:38:57-04:00"
     },
@@ -1607,6 +1621,13 @@
     },
     {
       "company": "Wellhub",
+      "title": "Director, SMB Sales & Success- Benelux & France",
+      "place": "Netherlands (Amsterdam - Hybrid)",
+      "url": "https://job-boards.greenhouse.io/gympass/jobs/8998702002",
+      "date": "2026-12-23T07:32:53-05:00"
+    },
+    {
+      "company": "Wellhub",
       "title": "ENT Business Development Representative | Talent Pool ",
       "place": "Miami, Florida",
       "url": "https://job-boards.greenhouse.io/gympass/jobs/8108633002",
@@ -1615,7 +1636,7 @@
     {
       "company": "Wellhub",
       "title": "Enterprise Account Manager",
-      "place": "Brazil (Belo Horizonte - Hybrid)",
+      "place": "Brazil (Belo Horizonte/Região Metropolitana - Hybrid)",
       "url": "https://job-boards.greenhouse.io/gympass/jobs/8868815002",
       "date": "2026-10-05T14:20:52-04:00"
     },
@@ -1636,7 +1657,7 @@
     {
       "company": "Wellhub",
       "title": "Key Account Manager",
-      "place": "Brazil (Belo Horizonte - Hybrid)",
+      "place": "Brazil (Belo Horizonte/Região Metropolitana - Hybrid)",
       "url": "https://job-boards.greenhouse.io/gympass/jobs/8868816002",
       "date": "2026-10-05T14:21:15-04:00"
     },
@@ -1702,13 +1723,6 @@
       "place": "Germany (Cologne - Hybrid)",
       "url": "https://job-boards.greenhouse.io/gympass/jobs/8671558002",
       "date": "2026-08-03T09:51:14-04:00"
-    },
-    {
-      "company": "Wellhub",
-      "title": "Partnerships Sales Account Manager",
-      "place": "Mexico (CDMX - Hybrid)",
-      "url": "https://job-boards.greenhouse.io/gympass/jobs/8900164002",
-      "date": "2026-10-23T16:36:46-04:00"
     },
     {
       "company": "Wellhub",
@@ -1852,13 +1866,6 @@
     },
     {
       "company": "Wellhub",
-      "title": "SMB Sales Junior Account Executive",
-      "place": "France (Hybrid)",
-      "url": "https://job-boards.greenhouse.io/gympass/jobs/8986487002",
-      "date": "2026-12-16T08:10:28-05:00"
-    },
-    {
-      "company": "Wellhub",
       "title": "SMB Sales Manager",
       "place": "Romania (Bucharest - Hybrid)",
       "url": "https://job-boards.greenhouse.io/gympass/jobs/8919194002",
@@ -1905,13 +1912,6 @@
       "place": "Brazil (Remote)",
       "url": "https://job-boards.greenhouse.io/gympass/jobs/8504504002",
       "date": "2026-09-03T16:08:22-04:00"
-    },
-    {
-      "company": "Wellhub",
-      "title": "Staff Product Management | Billing",
-      "place": "Brazil (Remote)",
-      "url": "https://job-boards.greenhouse.io/gympass/jobs/8916989002",
-      "date": "2026-10-28T07:31:25-04:00"
     },
     {
       "company": "Wellhub",
@@ -2064,6 +2064,13 @@
       "company": "VTEX",
       "title": "Sales Account Executive",
       "place": "Barcelona",
+      "url": "https://job-boards.greenhouse.io/vtex/jobs/6301436004",
+      "date": "2026-12-18T14:13:24-05:00"
+    },
+    {
+      "company": "VTEX",
+      "title": "Sales Account Executive",
+      "place": "Barcelona",
       "url": "https://job-boards.greenhouse.io/vtex/jobs/6300132004",
       "date": "2026-12-21T16:42:30-05:00"
     },
@@ -2094,6 +2101,13 @@
       "place": "São Paulo, Sao Paulo, Brazil",
       "url": "https://job-boards.greenhouse.io/vtex/jobs/6186796004",
       "date": "2026-11-11T12:32:25-05:00"
+    },
+    {
+      "company": "VTEX",
+      "title": "Sales Leader",
+      "place": "Buenos Aires; Santiago",
+      "url": "https://job-boards.greenhouse.io/vtex/jobs/6305611004",
+      "date": "2026-12-23T10:40:35-05:00"
     },
     {
       "company": "VTEX",
@@ -2136,6 +2150,13 @@
       "place": "Brazil",
       "url": "https://job-boards.greenhouse.io/vtex/jobs/6232047004",
       "date": "2026-10-22T10:56:17-04:00"
+    },
+    {
+      "company": "VTEX",
+      "title": "Solution Engineer Medellín",
+      "place": "Medellin",
+      "url": "https://job-boards.greenhouse.io/vtex/jobs/6212720004",
+      "date": "2026-10-15T05:08:02-04:00"
     },
     {
       "company": "VTEX",
@@ -3540,16 +3561,16 @@
     {
       "company": "Canonical",
       "title": "Sales Development Representative",
-      "place": "Office Based - London, UK",
-      "url": "https://job-boards.greenhouse.io/canonical/jobs/2955155",
-      "date": "2021-03-11T05:47:03-05:00"
+      "place": "Home Based - Americas",
+      "url": "https://job-boards.greenhouse.io/canonical/jobs/5912833",
+      "date": "2024-04-17T12:25:00-04:00"
     },
     {
       "company": "Canonical",
       "title": "Sales Development Representative",
-      "place": "Home Based - Americas",
-      "url": "https://job-boards.greenhouse.io/canonical/jobs/5912833",
-      "date": "2024-04-17T12:25:00-04:00"
+      "place": "Office Based - London, UK",
+      "url": "https://job-boards.greenhouse.io/canonical/jobs/2955155",
+      "date": "2021-03-11T05:47:03-05:00"
     },
     {
       "company": "Canonical",
@@ -4492,16 +4513,16 @@
     {
       "company": "GitLab",
       "title": "Business Development Representative ",
-      "place": "Remote, Ireland; Remote, Spain; Remote, United Kingdom",
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8532274002",
-      "date": "2026-05-01T11:28:37-04:00"
+      "place": "Remote, North America",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8532272002",
+      "date": "2026-05-01T11:27:22-04:00"
     },
     {
       "company": "GitLab",
       "title": "Business Development Representative ",
-      "place": "Remote, North America",
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8532272002",
-      "date": "2026-05-01T11:27:22-04:00"
+      "place": "Remote, Ireland; Remote, Spain; Remote, United Kingdom",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8532274002",
+      "date": "2026-05-01T11:28:37-04:00"
     },
     {
       "company": "GitLab",
@@ -4577,8 +4598,8 @@
       "company": "GitLab",
       "title": "Community & Belonging Partner",
       "place": "Remote",
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8976375002",
-      "date": "2026-12-18T14:50:07-05:00"
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8974434002",
+      "date": "2026-12-18T14:58:18-05:00"
     },
     {
       "company": "GitLab",
@@ -4591,8 +4612,8 @@
       "company": "GitLab",
       "title": "Community & Belonging Partner",
       "place": "Remote",
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8974434002",
-      "date": "2026-12-18T14:58:18-05:00"
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8976375002",
+      "date": "2026-12-18T14:50:07-05:00"
     },
     {
       "company": "GitLab",
@@ -4604,7 +4625,7 @@
     {
       "company": "GitLab",
       "title": "Counsel, Senior Compliance Specialist ",
-      "place": "Remote, Netherlands",
+      "place": "Remote, Netherlands; Remote, United Kingdom",
       "url": "https://job-boards.greenhouse.io/gitlab/jobs/8981301002",
       "date": "2026-12-15T12:01:11-05:00"
     },
@@ -4750,6 +4771,13 @@
     },
     {
       "company": "GitLab",
+      "title": "Engineering Manager, Trigger and Catalogue",
+      "place": "Remote, United Kingdom",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8976312002",
+      "date": "2026-12-23T11:00:20-05:00"
+    },
+    {
+      "company": "GitLab",
       "title": "Enterprise Account Executive - Singapore ",
       "place": "Remote, Singapore",
       "url": "https://job-boards.greenhouse.io/gitlab/jobs/8640151002",
@@ -4807,16 +4835,9 @@
     {
       "company": "GitLab",
       "title": "Intermediate Backend Engineer",
-      "place": "Remote, United Kingdom",
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8955470002",
-      "date": "2026-12-08T19:03:01-05:00"
-    },
-    {
-      "company": "GitLab",
-      "title": "Intermediate Backend Engineer",
-      "place": "Remote, Canada; Remote, United States",
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8952867002",
-      "date": "2026-12-08T16:24:49-05:00"
+      "place": "Remote, Israel",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8973111002",
+      "date": "2026-12-08T19:02:28-05:00"
     },
     {
       "company": "GitLab",
@@ -4828,9 +4849,16 @@
     {
       "company": "GitLab",
       "title": "Intermediate Backend Engineer",
-      "place": "Remote, Israel",
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8973111002",
-      "date": "2026-12-08T19:02:28-05:00"
+      "place": "Remote, United Kingdom",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8955470002",
+      "date": "2026-12-08T19:03:01-05:00"
+    },
+    {
+      "company": "GitLab",
+      "title": "Intermediate Backend Engineer",
+      "place": "Remote, Canada; Remote, United States",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8952867002",
+      "date": "2026-12-08T16:24:49-05:00"
     },
     {
       "company": "GitLab",
@@ -4855,20 +4883,6 @@
     },
     {
       "company": "GitLab",
-      "title": "Intermediate Fullstack Engineer, Subscription Lifecycle ",
-      "place": "Remote, Canada; Remote, United States",
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8922249002",
-      "date": "2026-11-03T11:38:14-05:00"
-    },
-    {
-      "company": "GitLab",
-      "title": "Intermediate Security Engineer, Security Incident Response Team (SIRT)",
-      "place": "Remote, United States",
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8950027002",
-      "date": "2026-11-23T13:15:55-05:00"
-    },
-    {
-      "company": "GitLab",
       "title": "Junior Talent Operations Specialist",
       "place": "Remote, United States",
       "url": "https://job-boards.greenhouse.io/gitlab/jobs/8950794002",
@@ -4880,6 +4894,13 @@
       "place": "Remote, Australia; Remote, Singapore",
       "url": "https://job-boards.greenhouse.io/gitlab/jobs/8891827002",
       "date": "2026-10-15T16:47:32-04:00"
+    },
+    {
+      "company": "GitLab",
+      "title": "Legal Counsel, Commercial",
+      "place": "Remote Ireland; Remote, United Kingdom",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8811842002",
+      "date": "2026-09-23T12:27:56-04:00"
     },
     {
       "company": "GitLab",
@@ -5135,6 +5156,13 @@
     },
     {
       "company": "GitLab",
+      "title": "Regional Sales Director, Federal Civilian",
+      "place": "Remote, United States",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8995165002",
+      "date": "2026-12-22T15:01:25-05:00"
+    },
+    {
+      "company": "GitLab",
       "title": "Regional Sales Director, Financial Services - NYC ",
       "place": "Remote, United States",
       "url": "https://job-boards.greenhouse.io/gitlab/jobs/8895702002",
@@ -5240,17 +5268,10 @@
     },
     {
       "company": "GitLab",
-      "title": "Senior Backend Engineer",
-      "place": "Remote, United Kingdom",
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8955472002",
-      "date": "2026-12-09T10:57:21-05:00"
-    },
-    {
-      "company": "GitLab",
-      "title": "Senior Backend Engineer",
+      "title": "Senior Automation Engineer, IT",
       "place": "Remote, United States",
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8952874002",
-      "date": "2026-12-10T18:44:39-05:00"
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8974523002",
+      "date": "2026-12-22T13:13:00-05:00"
     },
     {
       "company": "GitLab",
@@ -5265,6 +5286,20 @@
       "place": "Remote, Poland",
       "url": "https://job-boards.greenhouse.io/gitlab/jobs/8979358002",
       "date": "2026-12-16T09:26:13-05:00"
+    },
+    {
+      "company": "GitLab",
+      "title": "Senior Backend Engineer",
+      "place": "Remote, United States",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8952874002",
+      "date": "2026-12-10T18:44:39-05:00"
+    },
+    {
+      "company": "GitLab",
+      "title": "Senior Backend Engineer",
+      "place": "Remote, United Kingdom",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8955472002",
+      "date": "2026-12-09T10:57:21-05:00"
     },
     {
       "company": "GitLab",
@@ -5377,6 +5412,13 @@
       "place": "Remote, Canada; Remote, India; Remote, United States",
       "url": "https://job-boards.greenhouse.io/gitlab/jobs/8863314002",
       "date": "2026-10-15T15:52:29-04:00"
+    },
+    {
+      "company": "GitLab",
+      "title": "Senior People Operations Specialist",
+      "place": "Bangalore, India",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8988380002",
+      "date": "2026-12-22T12:53:57-05:00"
     },
     {
       "company": "GitLab",
@@ -5605,9 +5647,9 @@
     {
       "company": "GitLab",
       "title": "Senior Staff SRE, Architecture Engineering: Hosted Runners",
-      "place": "Remote, Canada",
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8973240002",
-      "date": "2026-12-04T16:52:30-05:00"
+      "place": "Remote, United Kingdom",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8973239002",
+      "date": "2026-12-04T16:51:42-05:00"
     },
     {
       "company": "GitLab",
@@ -5619,9 +5661,9 @@
     {
       "company": "GitLab",
       "title": "Senior Staff SRE, Architecture Engineering: Hosted Runners",
-      "place": "Remote, United Kingdom",
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8973239002",
-      "date": "2026-12-04T16:51:42-05:00"
+      "place": "Remote, Canada",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8973240002",
+      "date": "2026-12-04T16:52:30-05:00"
     },
     {
       "company": "GitLab",
@@ -5633,16 +5675,16 @@
     {
       "company": "GitLab",
       "title": "Senior Support Engineer",
-      "place": "Remote, South Korea",
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8692880002",
-      "date": "2026-08-18T11:27:32-04:00"
+      "place": "Bangalore, India",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8692874002",
+      "date": "2026-08-18T05:16:27-04:00"
     },
     {
       "company": "GitLab",
       "title": "Senior Support Engineer",
-      "place": "Bangalore, India",
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8692874002",
-      "date": "2026-08-18T05:16:27-04:00"
+      "place": "Remote, South Korea",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8692880002",
+      "date": "2026-08-18T11:27:32-04:00"
     },
     {
       "company": "GitLab",
@@ -5664,6 +5706,13 @@
       "place": "Remote, Canada; Remote, United States",
       "url": "https://job-boards.greenhouse.io/gitlab/jobs/8987667002",
       "date": "2026-12-16T11:51:18-05:00"
+    },
+    {
+      "company": "GitLab",
+      "title": "Software Engineer, Delivery : Release",
+      "place": "Bangalore, India",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8916232002",
+      "date": "2026-10-28T00:26:37-04:00"
     },
     {
       "company": "GitLab",
@@ -5730,13 +5779,6 @@
     },
     {
       "company": "GitLab",
-      "title": "Sr. Manager, Support Engineering (Public Sector) ",
-      "place": "Remote, United States",
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8944779002",
-      "date": "2026-11-17T10:37:22-05:00"
-    },
-    {
-      "company": "GitLab",
       "title": "Staff Backend Engineer, Architecture Engineering: Nonlinear Productivity",
       "place": "Remote, Canada; Remote, United States",
       "url": "https://job-boards.greenhouse.io/gitlab/jobs/8646544002",
@@ -5762,6 +5804,13 @@
       "place": "Remote, United Kingdom",
       "url": "https://job-boards.greenhouse.io/gitlab/jobs/8982684002",
       "date": "2026-12-21T04:17:40-05:00"
+    },
+    {
+      "company": "GitLab",
+      "title": "Staff Backend Engineer (Go), Async",
+      "place": "Remote, United Kingdom",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8978037002",
+      "date": "2026-12-23T11:00:49-05:00"
     },
     {
       "company": "GitLab",
@@ -6080,7 +6129,7 @@
     },
     {
       "company": "Datadog",
-      "title": "AI Research Scientist – Datadog AI Research",
+      "title": "AI Research Scientist - Datadog AI Research",
       "place": "New York, New York, USA; Pittsburgh, Pennsylvania, USA",
       "url": "https://careers.datadoghq.com/detail/6572669/?gh_jid=6572669",
       "date": "2025-01-24T09:48:23-05:00"
@@ -6102,16 +6151,9 @@
     {
       "company": "Datadog",
       "title": "Commercial Account Executive",
-      "place": "Bangalore, India",
-      "url": "https://careers.datadoghq.com/detail/6512321/?gh_jid=6512321",
-      "date": "2025-01-07T21:10:37-05:00"
-    },
-    {
-      "company": "Datadog",
-      "title": "Commercial Account Executive",
-      "place": "Sydney, Australia",
-      "url": "https://careers.datadoghq.com/detail/7463765/?gh_jid=7463765",
-      "date": "2025-12-14T21:53:24-05:00"
+      "place": "Seoul, South Korea",
+      "url": "https://careers.datadoghq.com/detail/6512326/?gh_jid=6512326",
+      "date": "2025-01-07T19:49:07-05:00"
     },
     {
       "company": "Datadog",
@@ -6126,6 +6168,20 @@
       "place": "Denver, Colorado, USA",
       "url": "https://careers.datadoghq.com/detail/1694375/?gh_jid=1694375",
       "date": "2019-05-16T15:41:10-04:00"
+    },
+    {
+      "company": "Datadog",
+      "title": "Commercial Account Executive",
+      "place": "Sydney, Australia",
+      "url": "https://careers.datadoghq.com/detail/7463765/?gh_jid=7463765",
+      "date": "2025-12-14T21:53:24-05:00"
+    },
+    {
+      "company": "Datadog",
+      "title": "Commercial Account Executive",
+      "place": "Bangalore, India",
+      "url": "https://careers.datadoghq.com/detail/6512321/?gh_jid=6512321",
+      "date": "2025-01-07T21:10:37-05:00"
     },
     {
       "company": "Datadog",
@@ -6147,13 +6203,6 @@
       "place": "Seoul, South Korea",
       "url": "https://careers.datadoghq.com/detail/6512586/?gh_jid=6512586",
       "date": "2025-01-07T19:49:08-05:00"
-    },
-    {
-      "company": "Datadog",
-      "title": "Commercial Account Executive",
-      "place": "Seoul, South Korea",
-      "url": "https://careers.datadoghq.com/detail/6512326/?gh_jid=6512326",
-      "date": "2025-01-07T19:49:07-05:00"
     },
     {
       "company": "Datadog",
@@ -6207,16 +6256,16 @@
     {
       "company": "Datadog",
       "title": "Commercial Sales Engineer",
-      "place": "Dublin, Ireland",
-      "url": "https://careers.datadoghq.com/detail/8484994/?gh_jid=8484994",
-      "date": "2026-12-15T04:56:59-05:00"
+      "place": "Boston, Massachusetts, USA",
+      "url": "https://careers.datadoghq.com/detail/8473393/?gh_jid=8473393",
+      "date": "2026-12-15T15:05:26-05:00"
     },
     {
       "company": "Datadog",
       "title": "Commercial Sales Engineer",
-      "place": "Boston, Massachusetts, USA",
-      "url": "https://careers.datadoghq.com/detail/8473393/?gh_jid=8473393",
-      "date": "2026-12-15T15:05:26-05:00"
+      "place": "Dublin, Ireland",
+      "url": "https://careers.datadoghq.com/detail/8484994/?gh_jid=8484994",
+      "date": "2026-12-15T04:56:59-05:00"
     },
     {
       "company": "Datadog",
@@ -6231,13 +6280,6 @@
       "place": "Amsterdam, The Netherlands; Dublin, Ireland",
       "url": "https://careers.datadoghq.com/detail/8398963/?gh_jid=8398963",
       "date": "2026-11-20T03:53:29-05:00"
-    },
-    {
-      "company": "Datadog",
-      "title": "Commercial Sales Engineer (Sao Paulo)",
-      "place": "Sao Paulo, Brazil",
-      "url": "https://careers.datadoghq.com/detail/8211090/?gh_jid=8211090",
-      "date": "2026-09-18T12:44:32-04:00"
     },
     {
       "company": "Datadog",
@@ -6423,13 +6465,6 @@
     },
     {
       "company": "Datadog",
-      "title": "Director, Enterprise Security Sales",
-      "place": "Chicago, Illinois, USA",
-      "url": "https://careers.datadoghq.com/detail/8234299/?gh_jid=8234299",
-      "date": "2026-12-10T16:13:11-05:00"
-    },
-    {
-      "company": "Datadog",
       "title": "Director, Mid-Market Sales",
       "place": "Tokyo, Japan",
       "url": "https://careers.datadoghq.com/detail/8429590/?gh_jid=8429590",
@@ -6523,8 +6558,8 @@
       "company": "Datadog",
       "title": "Enterprise Customer Success Manager",
       "place": "Tokyo, Japan",
-      "url": "https://careers.datadoghq.com/detail/7436312/?gh_jid=7436312",
-      "date": "2025-12-03T01:31:01-05:00"
+      "url": "https://careers.datadoghq.com/detail/7435209/?gh_jid=7435209",
+      "date": "2025-12-03T01:31:00-05:00"
     },
     {
       "company": "Datadog",
@@ -6537,8 +6572,8 @@
       "company": "Datadog",
       "title": "Enterprise Customer Success Manager",
       "place": "Tokyo, Japan",
-      "url": "https://careers.datadoghq.com/detail/7435209/?gh_jid=7435209",
-      "date": "2025-12-03T01:31:00-05:00"
+      "url": "https://careers.datadoghq.com/detail/7436312/?gh_jid=7436312",
+      "date": "2025-12-03T01:31:01-05:00"
     },
     {
       "company": "Datadog",
@@ -6558,15 +6593,8 @@
       "company": "Datadog",
       "title": "Enterprise Sales Engineer",
       "place": "Osaka, Japan",
-      "url": "https://careers.datadoghq.com/detail/6703351/?gh_jid=6703351",
-      "date": "2025-03-12T05:33:51-04:00"
-    },
-    {
-      "company": "Datadog",
-      "title": "Enterprise Sales Engineer",
-      "place": "Thailand, Remote",
-      "url": "https://careers.datadoghq.com/detail/8458692/?gh_jid=8458692",
-      "date": "2026-12-11T02:34:18-05:00"
+      "url": "https://careers.datadoghq.com/detail/6430289/?gh_jid=6430289",
+      "date": "2024-11-27T23:41:34-05:00"
     },
     {
       "company": "Datadog",
@@ -6586,8 +6614,15 @@
       "company": "Datadog",
       "title": "Enterprise Sales Engineer",
       "place": "Osaka, Japan",
-      "url": "https://careers.datadoghq.com/detail/6430289/?gh_jid=6430289",
-      "date": "2024-11-27T23:41:34-05:00"
+      "url": "https://careers.datadoghq.com/detail/6703351/?gh_jid=6703351",
+      "date": "2025-03-12T05:33:51-04:00"
+    },
+    {
+      "company": "Datadog",
+      "title": "Enterprise Sales Engineer",
+      "place": "Thailand, Remote",
+      "url": "https://careers.datadoghq.com/detail/8458692/?gh_jid=8458692",
+      "date": "2026-12-11T02:34:18-05:00"
     },
     {
       "company": "Datadog",
@@ -6662,23 +6697,9 @@
     {
       "company": "Datadog",
       "title": "Enterprise Sales Executive",
-      "place": "Colombia, Remote",
-      "url": "https://careers.datadoghq.com/detail/7405834/?gh_jid=7405834",
-      "date": "2026-11-11T13:37:37-05:00"
-    },
-    {
-      "company": "Datadog",
-      "title": "Enterprise Sales Executive",
-      "place": "Mexico City, Mexico",
-      "url": "https://careers.datadoghq.com/detail/7939175/?gh_jid=7939175",
-      "date": "2026-11-24T09:48:47-05:00"
-    },
-    {
-      "company": "Datadog",
-      "title": "Enterprise Sales Executive",
-      "place": "Florida, USA, Remote",
-      "url": "https://careers.datadoghq.com/detail/7466155/?gh_jid=7466155",
-      "date": "2026-01-13T09:56:08-05:00"
+      "place": "Michigan, USA, Remote; Ohio, USA, Remote; Pennsylvania, USA, Remote",
+      "url": "https://careers.datadoghq.com/detail/7463138/?gh_jid=7463138",
+      "date": "2026-11-06T14:07:02-05:00"
     },
     {
       "company": "Datadog",
@@ -6690,9 +6711,9 @@
     {
       "company": "Datadog",
       "title": "Enterprise Sales Executive",
-      "place": "North Carolina, USA, Remote; Tennessee, USA, Remote",
-      "url": "https://careers.datadoghq.com/detail/7465857/?gh_jid=7465857",
-      "date": "2025-12-17T09:05:19-05:00"
+      "place": "Florida, USA, Remote",
+      "url": "https://careers.datadoghq.com/detail/7466155/?gh_jid=7466155",
+      "date": "2026-01-13T09:56:08-05:00"
     },
     {
       "company": "Datadog",
@@ -6711,6 +6732,27 @@
     {
       "company": "Datadog",
       "title": "Enterprise Sales Executive",
+      "place": "Washington, District of Columbia, USA",
+      "url": "https://careers.datadoghq.com/detail/7426707/?gh_jid=7426707",
+      "date": "2025-12-02T12:57:33-05:00"
+    },
+    {
+      "company": "Datadog",
+      "title": "Enterprise Sales Executive",
+      "place": "Mexico City, Mexico",
+      "url": "https://careers.datadoghq.com/detail/7939175/?gh_jid=7939175",
+      "date": "2026-11-24T09:48:47-05:00"
+    },
+    {
+      "company": "Datadog",
+      "title": "Enterprise Sales Executive",
+      "place": "Colombia, Remote",
+      "url": "https://careers.datadoghq.com/detail/7405834/?gh_jid=7405834",
+      "date": "2026-11-11T13:37:37-05:00"
+    },
+    {
+      "company": "Datadog",
+      "title": "Enterprise Sales Executive",
       "place": "Seoul, South Korea",
       "url": "https://careers.datadoghq.com/detail/7703288/?gh_jid=7703288",
       "date": "2026-03-12T19:10:43-04:00"
@@ -6718,23 +6760,16 @@
     {
       "company": "Datadog",
       "title": "Enterprise Sales Executive",
+      "place": "North Carolina, USA, Remote; Tennessee, USA, Remote",
+      "url": "https://careers.datadoghq.com/detail/7465857/?gh_jid=7465857",
+      "date": "2025-12-17T09:05:19-05:00"
+    },
+    {
+      "company": "Datadog",
+      "title": "Enterprise Sales Executive",
       "place": "New York, New York, USA",
       "url": "https://careers.datadoghq.com/detail/7405831/?gh_jid=7405831",
       "date": "2026-01-06T11:35:06-05:00"
-    },
-    {
-      "company": "Datadog",
-      "title": "Enterprise Sales Executive",
-      "place": "Michigan, USA, Remote; Ohio, USA, Remote; Pennsylvania, USA, Remote",
-      "url": "https://careers.datadoghq.com/detail/7463138/?gh_jid=7463138",
-      "date": "2026-11-06T14:07:02-05:00"
-    },
-    {
-      "company": "Datadog",
-      "title": "Enterprise Sales Executive",
-      "place": "Washington, District of Columbia, USA",
-      "url": "https://careers.datadoghq.com/detail/7426707/?gh_jid=7426707",
-      "date": "2025-12-02T12:57:33-05:00"
     },
     {
       "company": "Datadog",
@@ -6760,16 +6795,16 @@
     {
       "company": "Datadog",
       "title": "Enterprise Sales Executive (SLED)",
-      "place": "Illinois, USA, Remote; Michigan, USA, Remote; Texas, USA, Remote",
-      "url": "https://careers.datadoghq.com/detail/7453039/?gh_jid=7453039",
-      "date": "2025-12-29T12:23:53-05:00"
+      "place": "San Francisco, California, USA",
+      "url": "https://careers.datadoghq.com/detail/7426752/?gh_jid=7426752",
+      "date": "2025-12-01T13:28:52-05:00"
     },
     {
       "company": "Datadog",
       "title": "Enterprise Sales Executive (SLED)",
-      "place": "Washington, USA, Remote",
-      "url": "https://careers.datadoghq.com/detail/6379544/?gh_jid=6379544",
-      "date": "2024-11-13T15:13:13-05:00"
+      "place": "Illinois, USA, Remote; Michigan, USA, Remote; Texas, USA, Remote",
+      "url": "https://careers.datadoghq.com/detail/7453039/?gh_jid=7453039",
+      "date": "2025-12-29T12:23:53-05:00"
     },
     {
       "company": "Datadog",
@@ -6781,9 +6816,9 @@
     {
       "company": "Datadog",
       "title": "Enterprise Sales Executive (SLED)",
-      "place": "San Francisco, California, USA",
-      "url": "https://careers.datadoghq.com/detail/7426752/?gh_jid=7426752",
-      "date": "2025-12-01T13:28:52-05:00"
+      "place": "Washington, USA, Remote",
+      "url": "https://careers.datadoghq.com/detail/6379544/?gh_jid=6379544",
+      "date": "2024-11-13T15:13:13-05:00"
     },
     {
       "company": "Datadog",
@@ -6795,9 +6830,16 @@
     {
       "company": "Datadog",
       "title": "Enterprise Security Sales Specialist",
-      "place": "San Francisco, California, USA",
-      "url": "https://careers.datadoghq.com/detail/8243668/?gh_jid=8243668",
-      "date": "2026-10-14T09:34:44-04:00"
+      "place": "California, USA, Remote",
+      "url": "https://careers.datadoghq.com/detail/8256245/?gh_jid=8256245",
+      "date": "2026-10-14T09:34:46-04:00"
+    },
+    {
+      "company": "Datadog",
+      "title": "Enterprise Security Sales Specialist",
+      "place": "District of Columbia, USA, Remote; North Carolina, USA, Remote",
+      "url": "https://careers.datadoghq.com/detail/7132132/?gh_jid=7132132",
+      "date": "2025-08-12T10:03:11-04:00"
     },
     {
       "company": "Datadog",
@@ -6816,16 +6858,9 @@
     {
       "company": "Datadog",
       "title": "Enterprise Security Sales Specialist",
-      "place": "District of Columbia, USA, Remote; North Carolina, USA, Remote",
-      "url": "https://careers.datadoghq.com/detail/7132132/?gh_jid=7132132",
-      "date": "2025-08-12T10:03:11-04:00"
-    },
-    {
-      "company": "Datadog",
-      "title": "Enterprise Security Sales Specialist",
-      "place": "California, USA, Remote",
-      "url": "https://careers.datadoghq.com/detail/8256245/?gh_jid=8256245",
-      "date": "2026-10-14T09:34:46-04:00"
+      "place": "San Francisco, California, USA",
+      "url": "https://careers.datadoghq.com/detail/8243668/?gh_jid=8243668",
+      "date": "2026-10-14T09:34:44-04:00"
     },
     {
       "company": "Datadog",
@@ -6833,20 +6868,6 @@
       "place": "New York, New York, USA",
       "url": "https://careers.datadoghq.com/detail/8242795/?gh_jid=8242795",
       "date": "2026-10-05T12:03:08-04:00"
-    },
-    {
-      "company": "Datadog",
-      "title": "Executive Recruiter",
-      "place": "Dublin, Ireland; London, United Kingdom",
-      "url": "https://careers.datadoghq.com/detail/8331059/?gh_jid=8331059",
-      "date": "2026-11-16T14:04:25-05:00"
-    },
-    {
-      "company": "Datadog",
-      "title": "Executive Recruiter",
-      "place": "Boston, Massachusetts, USA; New York, New York, USA",
-      "url": "https://careers.datadoghq.com/detail/8223733/?gh_jid=8223733",
-      "date": "2026-11-16T14:04:22-05:00"
     },
     {
       "company": "Datadog",
@@ -6882,13 +6903,6 @@
       "place": "New York, New York, USA; San Francisco, California, USA",
       "url": "https://careers.datadoghq.com/detail/8003181/?gh_jid=8003181",
       "date": "2026-06-24T10:18:28-04:00"
-    },
-    {
-      "company": "Datadog",
-      "title": "FP&A Analyst, Cloud Finance",
-      "place": "New York, New York, USA",
-      "url": "https://careers.datadoghq.com/detail/8267437/?gh_jid=8267437",
-      "date": "2026-10-13T09:25:59-04:00"
     },
     {
       "company": "Datadog",
@@ -6998,9 +7012,9 @@
     {
       "company": "Datadog",
       "title": "Major Account Manager",
-      "place": "Boston, Massachusetts, USA; New York, New York, USA",
-      "url": "https://careers.datadoghq.com/detail/7409198/?gh_jid=7409198",
-      "date": "2025-12-17T12:04:06-05:00"
+      "place": "Chile, Remote; Colombia, Remote",
+      "url": "https://careers.datadoghq.com/detail/8369424/?gh_jid=8369424",
+      "date": "2026-12-22T13:29:09-05:00"
     },
     {
       "company": "Datadog",
@@ -7012,16 +7026,23 @@
     {
       "company": "Datadog",
       "title": "Major Account Manager",
-      "place": "Michigan, USA, Remote; Ohio, USA, Remote; Texas, USA, Remote",
-      "url": "https://careers.datadoghq.com/detail/8125958/?gh_jid=8125958",
-      "date": "2026-10-28T16:13:31-04:00"
+      "place": "Florida, USA, Remote; North Carolina, USA, Remote",
+      "url": "https://careers.datadoghq.com/detail/7492312/?gh_jid=7492312",
+      "date": "2025-12-23T08:45:13-05:00"
     },
     {
       "company": "Datadog",
       "title": "Major Account Manager",
-      "place": "Florida, USA, Remote; North Carolina, USA, Remote",
-      "url": "https://careers.datadoghq.com/detail/7492312/?gh_jid=7492312",
-      "date": "2025-12-23T08:45:13-05:00"
+      "place": "Boston, Massachusetts, USA; New York, New York, USA",
+      "url": "https://careers.datadoghq.com/detail/7409198/?gh_jid=7409198",
+      "date": "2025-12-17T12:04:06-05:00"
+    },
+    {
+      "company": "Datadog",
+      "title": "Major Account Manager",
+      "place": "Michigan, USA, Remote; Ohio, USA, Remote; Texas, USA, Remote",
+      "url": "https://careers.datadoghq.com/detail/8125958/?gh_jid=8125958",
+      "date": "2026-10-28T16:13:31-04:00"
     },
     {
       "company": "Datadog",
@@ -7071,13 +7092,6 @@
       "place": "Boston, Massachusetts, USA",
       "url": "https://careers.datadoghq.com/detail/8146986/?gh_jid=8146986",
       "date": "2026-08-24T09:43:57-04:00"
-    },
-    {
-      "company": "Datadog",
-      "title": "Manager, Commercial Sales",
-      "place": "Denver, Colorado, USA",
-      "url": "https://careers.datadoghq.com/detail/8172091/?gh_jid=8172091",
-      "date": "2026-10-13T10:28:20-04:00"
     },
     {
       "company": "Datadog",
@@ -7214,13 +7228,6 @@
     },
     {
       "company": "Datadog",
-      "title": "Manager, Mid-Market Sales",
-      "place": "Denver, Colorado, USA",
-      "url": "https://careers.datadoghq.com/detail/8191288/?gh_jid=8191288",
-      "date": "2026-09-17T10:43:02-04:00"
-    },
-    {
-      "company": "Datadog",
       "title": "Manager, Mid-Market Sales (DACH)",
       "place": "Amsterdam, The Netherlands",
       "url": "https://careers.datadoghq.com/detail/8500950/?gh_jid=8500950",
@@ -7258,36 +7265,15 @@
       "company": "Datadog",
       "title": "Mid Market Account Executive",
       "place": "Tokyo, Japan",
-      "url": "https://careers.datadoghq.com/detail/6523631/?gh_jid=6523631",
-      "date": "2025-01-09T23:38:04-05:00"
-    },
-    {
-      "company": "Datadog",
-      "title": "Mid Market Account Executive",
-      "place": "Tokyo, Japan",
       "url": "https://careers.datadoghq.com/detail/6522009/?gh_jid=6522009",
       "date": "2025-01-09T23:38:02-05:00"
     },
     {
       "company": "Datadog",
-      "title": "Mid-Market Account Executive",
-      "place": "Boston, Massachusetts, USA",
-      "url": "https://careers.datadoghq.com/detail/6798820/?gh_jid=6798820",
-      "date": "2025-04-15T13:07:43-04:00"
-    },
-    {
-      "company": "Datadog",
-      "title": "Mid-Market Account Executive",
-      "place": "Sao Paulo, Brazil",
-      "url": "https://careers.datadoghq.com/detail/8303404/?gh_jid=8303404",
-      "date": "2026-10-21T22:06:50-04:00"
-    },
-    {
-      "company": "Datadog",
-      "title": "Mid-Market Account Executive",
-      "place": "New York, New York, USA",
-      "url": "https://careers.datadoghq.com/detail/6665385/?gh_jid=6665385",
-      "date": "2025-03-03T13:31:19-05:00"
+      "title": "Mid Market Account Executive",
+      "place": "Tokyo, Japan",
+      "url": "https://careers.datadoghq.com/detail/6523631/?gh_jid=6523631",
+      "date": "2025-01-09T23:38:04-05:00"
     },
     {
       "company": "Datadog",
@@ -7302,6 +7288,27 @@
       "place": "Denver, Colorado, USA",
       "url": "https://careers.datadoghq.com/detail/6163246/?gh_jid=6163246",
       "date": "2024-08-26T16:44:46-04:00"
+    },
+    {
+      "company": "Datadog",
+      "title": "Mid-Market Account Executive",
+      "place": "New York, New York, USA",
+      "url": "https://careers.datadoghq.com/detail/6665385/?gh_jid=6665385",
+      "date": "2025-03-03T13:31:19-05:00"
+    },
+    {
+      "company": "Datadog",
+      "title": "Mid-Market Account Executive",
+      "place": "Boston, Massachusetts, USA",
+      "url": "https://careers.datadoghq.com/detail/6798820/?gh_jid=6798820",
+      "date": "2025-04-15T13:07:43-04:00"
+    },
+    {
+      "company": "Datadog",
+      "title": "Mid-Market Account Executive",
+      "place": "Sao Paulo, Brazil",
+      "url": "https://careers.datadoghq.com/detail/8303404/?gh_jid=8303404",
+      "date": "2026-10-21T22:06:50-04:00"
     },
     {
       "company": "Datadog",
@@ -7404,16 +7411,16 @@
     {
       "company": "Datadog",
       "title": "Principal GSI Partner Manager - Accenture (EMEA)",
-      "place": "United Kingdom, Remote",
-      "url": "https://careers.datadoghq.com/detail/8203733/?gh_jid=8203733",
-      "date": "2026-09-18T05:55:33-04:00"
+      "place": "London, United Kingdom",
+      "url": "https://careers.datadoghq.com/detail/8219989/?gh_jid=8219989",
+      "date": "2026-09-21T04:54:47-04:00"
     },
     {
       "company": "Datadog",
       "title": "Principal GSI Partner Manager - Accenture (EMEA)",
-      "place": "London, United Kingdom",
-      "url": "https://careers.datadoghq.com/detail/8219989/?gh_jid=8219989",
-      "date": "2026-09-21T04:54:47-04:00"
+      "place": "United Kingdom, Remote",
+      "url": "https://careers.datadoghq.com/detail/8203733/?gh_jid=8203733",
+      "date": "2026-09-18T05:55:33-04:00"
     },
     {
       "company": "Datadog",
@@ -7502,16 +7509,16 @@
     {
       "company": "Datadog",
       "title": "Recruiter II, Business Recruiting",
-      "place": "Tokyo, Japan",
-      "url": "https://careers.datadoghq.com/detail/7650367/?gh_jid=7650367",
-      "date": "2026-02-27T00:33:46-05:00"
+      "place": "Singapore, Singapore",
+      "url": "https://careers.datadoghq.com/detail/8041182/?gh_jid=8041182",
+      "date": "2026-07-06T01:54:36-04:00"
     },
     {
       "company": "Datadog",
       "title": "Recruiter II, Business Recruiting",
-      "place": "Singapore, Singapore",
-      "url": "https://careers.datadoghq.com/detail/8041182/?gh_jid=8041182",
-      "date": "2026-07-06T01:54:36-04:00"
+      "place": "Tokyo, Japan",
+      "url": "https://careers.datadoghq.com/detail/7650367/?gh_jid=7650367",
+      "date": "2026-02-27T00:33:46-05:00"
     },
     {
       "company": "Datadog",
@@ -7537,23 +7544,16 @@
     {
       "company": "Datadog",
       "title": "Recruiting Sourcer",
-      "place": "Singapore, Singapore",
-      "url": "https://careers.datadoghq.com/detail/8398414/?gh_jid=8398414",
-      "date": "2026-11-22T21:36:07-05:00"
-    },
-    {
-      "company": "Datadog",
-      "title": "Recruiting Sourcer",
       "place": "Sydney, Australia",
       "url": "https://careers.datadoghq.com/detail/8329282/?gh_jid=8329282",
       "date": "2026-10-28T21:14:16-04:00"
     },
     {
       "company": "Datadog",
-      "title": "Regional Director - Enterprise Sales",
-      "place": "Tokyo, Japan",
-      "url": "https://careers.datadoghq.com/detail/8210153/?gh_jid=8210153",
-      "date": "2026-09-22T22:29:51-04:00"
+      "title": "Recruiting Sourcer",
+      "place": "Singapore, Singapore",
+      "url": "https://careers.datadoghq.com/detail/8398414/?gh_jid=8398414",
+      "date": "2026-11-22T21:36:07-05:00"
     },
     {
       "company": "Datadog",
@@ -7561,6 +7561,13 @@
       "place": "Tokyo, Japan",
       "url": "https://careers.datadoghq.com/detail/8210323/?gh_jid=8210323",
       "date": "2026-09-22T22:29:53-04:00"
+    },
+    {
+      "company": "Datadog",
+      "title": "Regional Director - Enterprise Sales",
+      "place": "Tokyo, Japan",
+      "url": "https://careers.datadoghq.com/detail/8210153/?gh_jid=8210153",
+      "date": "2026-09-22T22:29:51-04:00"
     },
     {
       "company": "Datadog",
@@ -7607,16 +7614,23 @@
     {
       "company": "Datadog",
       "title": "Research Science Intern (PhD)",
+      "place": "New York, New York, USA",
+      "url": "https://careers.datadoghq.com/detail/8288916/?gh_jid=8288916",
+      "date": "2026-11-30T10:23:01-05:00"
+    },
+    {
+      "company": "Datadog",
+      "title": "Research Science Intern (PhD)",
       "place": "New York, New York, USA; Pittsburgh, Pennsylvania, USA",
       "url": "https://careers.datadoghq.com/detail/8203657/?gh_jid=8203657",
       "date": "2026-09-15T13:30:59-04:00"
     },
     {
       "company": "Datadog",
-      "title": "Research Science Intern (PhD)",
-      "place": "New York, New York, USA",
-      "url": "https://careers.datadoghq.com/detail/8288916/?gh_jid=8288916",
-      "date": "2026-11-30T10:23:01-05:00"
+      "title": "Sales Development Representative",
+      "place": "Tokyo, Japan",
+      "url": "https://careers.datadoghq.com/detail/7806043/?gh_jid=7806043",
+      "date": "2026-04-17T01:57:06-04:00"
     },
     {
       "company": "Datadog",
@@ -7630,13 +7644,6 @@
       "title": "Sales Development Representative",
       "place": "Tokyo, Japan",
       "url": "https://careers.datadoghq.com/detail/7806117/?gh_jid=7806117",
-      "date": "2026-04-17T01:57:06-04:00"
-    },
-    {
-      "company": "Datadog",
-      "title": "Sales Development Representative",
-      "place": "Tokyo, Japan",
-      "url": "https://careers.datadoghq.com/detail/7806043/?gh_jid=7806043",
       "date": "2026-04-17T01:57:06-04:00"
     },
     {
@@ -7655,13 +7662,6 @@
     },
     {
       "company": "Datadog",
-      "title": "Sales Development Representative - Boston",
-      "place": "Boston, Massachusetts, USA",
-      "url": "https://careers.datadoghq.com/detail/6741571/?gh_jid=6741571",
-      "date": "2025-03-26T14:42:16-04:00"
-    },
-    {
-      "company": "Datadog",
       "title": "Sales Development Representative (Indonesia Market)",
       "place": "Singapore, Singapore",
       "url": "https://careers.datadoghq.com/detail/8440361/?gh_jid=8440361",
@@ -7670,16 +7670,16 @@
     {
       "company": "Datadog",
       "title": "Sales Development Representative (LATAM - Portuguese Speaking)",
-      "place": "Denver, Colorado, USA",
-      "url": "https://careers.datadoghq.com/detail/6685931/?gh_jid=6685931",
-      "date": "2025-03-28T19:09:44-04:00"
+      "place": "Boston, Massachusetts, USA",
+      "url": "https://careers.datadoghq.com/detail/8139396/?gh_jid=8139396",
+      "date": "2026-08-20T11:54:14-04:00"
     },
     {
       "company": "Datadog",
       "title": "Sales Development Representative (LATAM - Portuguese Speaking)",
-      "place": "Boston, Massachusetts, USA",
-      "url": "https://careers.datadoghq.com/detail/8139396/?gh_jid=8139396",
-      "date": "2026-08-20T11:54:14-04:00"
+      "place": "Denver, Colorado, USA",
+      "url": "https://careers.datadoghq.com/detail/6685931/?gh_jid=6685931",
+      "date": "2025-03-28T19:09:44-04:00"
     },
     {
       "company": "Datadog",
@@ -7720,15 +7720,15 @@
       "company": "Datadog",
       "title": "Sales Engineer",
       "place": "Tokyo, Japan",
-      "url": "https://careers.datadoghq.com/detail/8323909/?gh_jid=8323909",
-      "date": "2026-10-26T22:33:23-04:00"
+      "url": "https://careers.datadoghq.com/detail/8258855/?gh_jid=8258855",
+      "date": "2026-10-08T00:40:33-04:00"
     },
     {
       "company": "Datadog",
       "title": "Sales Engineer",
       "place": "Tokyo, Japan",
-      "url": "https://careers.datadoghq.com/detail/8258855/?gh_jid=8258855",
-      "date": "2026-10-08T00:40:33-04:00"
+      "url": "https://careers.datadoghq.com/detail/8323909/?gh_jid=8323909",
+      "date": "2026-10-26T22:33:23-04:00"
     },
     {
       "company": "Datadog",
@@ -7796,16 +7796,16 @@
     {
       "company": "Datadog",
       "title": "Senior Commercial Counsel",
-      "place": "Singapore, Singapore",
-      "url": "https://careers.datadoghq.com/detail/7905276/?gh_jid=7905276",
-      "date": "2026-05-12T05:13:30-04:00"
+      "place": "Melbourne, Australia",
+      "url": "https://careers.datadoghq.com/detail/8398016/?gh_jid=8398016",
+      "date": "2026-11-19T20:05:37-05:00"
     },
     {
       "company": "Datadog",
       "title": "Senior Commercial Counsel",
-      "place": "Melbourne, Australia",
-      "url": "https://careers.datadoghq.com/detail/8398016/?gh_jid=8398016",
-      "date": "2026-11-19T20:05:37-05:00"
+      "place": "Singapore, Singapore",
+      "url": "https://careers.datadoghq.com/detail/7905276/?gh_jid=7905276",
+      "date": "2026-05-12T05:13:30-04:00"
     },
     {
       "company": "Datadog",
@@ -7820,13 +7820,6 @@
       "place": "Denver, Colorado, USA; San Francisco, California, USA",
       "url": "https://careers.datadoghq.com/detail/8197674/?gh_jid=8197674",
       "date": "2026-09-21T11:54:26-04:00"
-    },
-    {
-      "company": "Datadog",
-      "title": "Senior Deal Desk Analyst - Dublin",
-      "place": "Amsterdam, The Netherlands; Dublin, Ireland",
-      "url": "https://careers.datadoghq.com/detail/8273655/?gh_jid=8273655",
-      "date": "2026-10-21T06:16:16-04:00"
     },
     {
       "company": "Datadog",
@@ -7866,7 +7859,7 @@
     {
       "company": "Datadog",
       "title": "Senior Enterprise Customer Success Manager",
-      "place": "Chicago, Illinois, USA; Denver, Colorado, USA",
+      "place": "Denver, Colorado, USA",
       "url": "https://careers.datadoghq.com/detail/8460526/?gh_jid=8460526",
       "date": "2026-12-16T09:11:11-05:00"
     },
@@ -7876,6 +7869,13 @@
       "place": "Amsterdam, The Netherlands",
       "url": "https://careers.datadoghq.com/detail/8508709/?gh_jid=8508709",
       "date": "2026-12-22T04:37:35-05:00"
+    },
+    {
+      "company": "Datadog",
+      "title": "Senior Field Marketing Manager",
+      "place": "New York, New York, USA",
+      "url": "https://careers.datadoghq.com/detail/8499679/?gh_jid=8499679",
+      "date": "2026-12-22T13:29:02-05:00"
     },
     {
       "company": "Datadog",
@@ -7929,6 +7929,13 @@
     {
       "company": "Datadog",
       "title": "Senior Partner Manager - Channels",
+      "place": "Tokyo, Japan",
+      "url": "https://careers.datadoghq.com/detail/8505699/?gh_jid=8505699",
+      "date": "2026-12-21T01:23:35-05:00"
+    },
+    {
+      "company": "Datadog",
+      "title": "Senior Partner Manager - Channels",
       "place": "Bangalore, India",
       "url": "https://careers.datadoghq.com/detail/8474694/?gh_jid=8474694",
       "date": "2026-12-11T11:32:34-05:00"
@@ -7939,13 +7946,6 @@
       "place": "Tokyo, Japan",
       "url": "https://careers.datadoghq.com/detail/8440177/?gh_jid=8440177",
       "date": "2026-12-18T00:17:52-05:00"
-    },
-    {
-      "company": "Datadog",
-      "title": "Senior Partner Manager - Channels",
-      "place": "Tokyo, Japan",
-      "url": "https://careers.datadoghq.com/detail/8505699/?gh_jid=8505699",
-      "date": "2026-12-21T01:23:35-05:00"
     },
     {
       "company": "Datadog",
@@ -7985,6 +7985,13 @@
     {
       "company": "Datadog",
       "title": "Senior Partner Manager - Channels (Security)",
+      "place": "Sydney, Australia",
+      "url": "https://careers.datadoghq.com/detail/8166231/?gh_jid=8166231",
+      "date": "2026-09-04T06:56:39-04:00"
+    },
+    {
+      "company": "Datadog",
+      "title": "Senior Partner Manager - Channels (Security)",
       "place": "Singapore, Singapore",
       "url": "https://careers.datadoghq.com/detail/8164588/?gh_jid=8164588",
       "date": "2026-09-04T06:56:37-04:00"
@@ -7995,13 +8002,6 @@
       "place": "Tokyo, Japan",
       "url": "https://careers.datadoghq.com/detail/8505709/?gh_jid=8505709",
       "date": "2026-12-21T01:24:11-05:00"
-    },
-    {
-      "company": "Datadog",
-      "title": "Senior Partner Manager - Channels (Security)",
-      "place": "Sydney, Australia",
-      "url": "https://careers.datadoghq.com/detail/8166231/?gh_jid=8166231",
-      "date": "2026-09-04T06:56:39-04:00"
     },
     {
       "company": "Datadog",
@@ -8089,10 +8089,10 @@
     },
     {
       "company": "Datadog",
-      "title": "Senior Sales Engineer - FED",
-      "place": "District of Columbia, USA, Remote; Maryland, USA, Remote; Virginia, USA, Remote",
-      "url": "https://careers.datadoghq.com/detail/8144628/?gh_jid=8144628",
-      "date": "2026-08-21T10:46:26-04:00"
+      "title": "Senior Sales Engineer - Key Accounts",
+      "place": "Arizona, USA, Remote; California, USA, Remote; Nevada, USA, Remote; Oregon, USA, Remote; Washington, USA, Remote",
+      "url": "https://careers.datadoghq.com/detail/7516279/?gh_jid=7516279",
+      "date": "2026-01-09T17:27:49-05:00"
     },
     {
       "company": "Datadog",
@@ -8104,9 +8104,9 @@
     {
       "company": "Datadog",
       "title": "Senior Sales Engineer - Key Accounts",
-      "place": "Arizona, USA, Remote; California, USA, Remote; Nevada, USA, Remote; Oregon, USA, Remote; Washington, USA, Remote",
-      "url": "https://careers.datadoghq.com/detail/7516279/?gh_jid=7516279",
-      "date": "2026-01-09T17:27:49-05:00"
+      "place": "New York, USA, Remote",
+      "url": "https://careers.datadoghq.com/detail/8443104/?gh_jid=8443104",
+      "date": "2026-12-22T12:02:55-05:00"
     },
     {
       "company": "Datadog",
@@ -8168,15 +8168,15 @@
       "company": "Datadog",
       "title": "Senior Sales Engineer - Public Sector",
       "place": "Tokyo, Japan",
-      "url": "https://careers.datadoghq.com/detail/8377133/?gh_jid=8377133",
-      "date": "2026-11-11T22:36:58-05:00"
+      "url": "https://careers.datadoghq.com/detail/8377430/?gh_jid=8377430",
+      "date": "2026-11-11T22:37:01-05:00"
     },
     {
       "company": "Datadog",
       "title": "Senior Sales Engineer - Public Sector",
       "place": "Tokyo, Japan",
-      "url": "https://careers.datadoghq.com/detail/8377430/?gh_jid=8377430",
-      "date": "2026-11-11T22:37:01-05:00"
+      "url": "https://careers.datadoghq.com/detail/8377133/?gh_jid=8377133",
+      "date": "2026-11-11T22:36:58-05:00"
     },
     {
       "company": "Datadog",
@@ -8202,13 +8202,6 @@
     {
       "company": "Datadog",
       "title": "Senior Security Sales Engineer",
-      "place": "Florida, USA, Remote; Georgia, USA, Remote; Massachusetts, USA, Remote; New York, USA, Remote",
-      "url": "https://careers.datadoghq.com/detail/8141240/?gh_jid=8141240",
-      "date": "2026-08-19T04:42:26-04:00"
-    },
-    {
-      "company": "Datadog",
-      "title": "Senior Security Sales Engineer",
       "place": "California, USA, Remote; Colorado, USA, Remote; Washington, USA, Remote",
       "url": "https://careers.datadoghq.com/detail/8141243/?gh_jid=8141243",
       "date": "2026-08-19T04:42:27-04:00"
@@ -8219,6 +8212,13 @@
       "place": "Illinois, USA, Remote; Texas, USA, Remote",
       "url": "https://careers.datadoghq.com/detail/7554877/?gh_jid=7554877",
       "date": "2026-01-23T09:29:03-05:00"
+    },
+    {
+      "company": "Datadog",
+      "title": "Senior Security Sales Engineer",
+      "place": "Florida, USA, Remote; Georgia, USA, Remote; Massachusetts, USA, Remote; New York, USA, Remote",
+      "url": "https://careers.datadoghq.com/detail/8141240/?gh_jid=8141240",
+      "date": "2026-08-19T04:42:26-04:00"
     },
     {
       "company": "Datadog",
@@ -8237,16 +8237,16 @@
     {
       "company": "Datadog",
       "title": "Senior Software Engineer - Distributed Systems",
-      "place": "Paris, France",
-      "url": "https://careers.datadoghq.com/detail/4599111/?gh_jid=4599111",
-      "date": "2022-10-05T10:56:15-04:00"
+      "place": "Boston, Massachusetts, USA; New York, New York, USA",
+      "url": "https://careers.datadoghq.com/detail/3851927/?gh_jid=3851927",
+      "date": "2022-01-27T20:39:32-05:00"
     },
     {
       "company": "Datadog",
       "title": "Senior Software Engineer - Distributed Systems",
-      "place": "Boston, Massachusetts, USA; New York, New York, USA",
-      "url": "https://careers.datadoghq.com/detail/3851927/?gh_jid=3851927",
-      "date": "2022-01-27T20:39:32-05:00"
+      "place": "Paris, France",
+      "url": "https://careers.datadoghq.com/detail/4599111/?gh_jid=4599111",
+      "date": "2022-10-05T10:56:15-04:00"
     },
     {
       "company": "Datadog",
@@ -8264,10 +8264,10 @@
     },
     {
       "company": "Datadog",
-      "title": "Senior Strategic Sourcing Analyst",
-      "place": "New York, New York, USA",
-      "url": "https://careers.datadoghq.com/detail/8314268/?gh_jid=8314268",
-      "date": "2026-10-27T14:07:45-04:00"
+      "title": "Senior Technical Account Manager - East",
+      "place": "Boston, Massachusetts, USA; New York, New York, USA",
+      "url": "https://careers.datadoghq.com/detail/8046392/?gh_jid=8046392",
+      "date": "2026-07-06T13:33:15-04:00"
     },
     {
       "company": "Datadog",
@@ -8300,16 +8300,16 @@
     {
       "company": "Datadog",
       "title": "Software Engineering Intern",
-      "place": "Madrid, Spain",
-      "url": "https://careers.datadoghq.com/detail/8114161/?gh_jid=8114161",
-      "date": "2026-09-08T10:04:29-04:00"
+      "place": "Paris, France",
+      "url": "https://careers.datadoghq.com/detail/8114186/?gh_jid=8114186",
+      "date": "2026-09-08T10:06:46-04:00"
     },
     {
       "company": "Datadog",
       "title": "Software Engineering Intern",
-      "place": "Paris, France",
-      "url": "https://careers.datadoghq.com/detail/8114186/?gh_jid=8114186",
-      "date": "2026-09-08T10:06:46-04:00"
+      "place": "Madrid, Spain",
+      "url": "https://careers.datadoghq.com/detail/8114161/?gh_jid=8114161",
+      "date": "2026-09-08T10:04:29-04:00"
     },
     {
       "company": "Datadog",
@@ -8356,16 +8356,16 @@
     {
       "company": "Datadog",
       "title": "Staff Research Scientist - Post-Training for Observability Native Models",
-      "place": "Paris, France",
-      "url": "https://careers.datadoghq.com/detail/8385200/?gh_jid=8385200",
-      "date": "2026-11-13T05:02:44-05:00"
+      "place": "New York, New York, USA; Pittsburgh, Pennsylvania, USA",
+      "url": "https://careers.datadoghq.com/detail/8261934/?gh_jid=8261934",
+      "date": "2026-10-07T12:34:22-04:00"
     },
     {
       "company": "Datadog",
       "title": "Staff Research Scientist - Post-Training for Observability Native Models",
-      "place": "New York, New York, USA; Pittsburgh, Pennsylvania, USA",
-      "url": "https://careers.datadoghq.com/detail/8261934/?gh_jid=8261934",
-      "date": "2026-10-07T12:34:22-04:00"
+      "place": "Paris, France",
+      "url": "https://careers.datadoghq.com/detail/8385200/?gh_jid=8385200",
+      "date": "2026-11-13T05:02:44-05:00"
     },
     {
       "company": "Datadog",
@@ -8391,6 +8391,20 @@
     {
       "company": "Datadog",
       "title": "Strategic Account Executive",
+      "place": "Bangalore, India",
+      "url": "https://careers.datadoghq.com/detail/8184643/?gh_jid=8184643",
+      "date": "2026-09-15T22:44:54-04:00"
+    },
+    {
+      "company": "Datadog",
+      "title": "Strategic Account Executive",
+      "place": "Washington, USA, Remote",
+      "url": "https://careers.datadoghq.com/detail/7131495/?gh_jid=7131495",
+      "date": "2026-01-23T16:04:00-05:00"
+    },
+    {
+      "company": "Datadog",
+      "title": "Strategic Account Executive",
       "place": "Singapore, Singapore",
       "url": "https://careers.datadoghq.com/detail/8440132/?gh_jid=8440132",
       "date": "2026-12-08T07:57:22-05:00"
@@ -8398,9 +8412,9 @@
     {
       "company": "Datadog",
       "title": "Strategic Account Executive",
-      "place": "Tokyo, Japan",
-      "url": "https://careers.datadoghq.com/detail/8421876/?gh_jid=8421876",
-      "date": "2026-11-27T23:18:55-05:00"
+      "place": "Chile, Remote",
+      "url": "https://careers.datadoghq.com/detail/7131404/?gh_jid=7131404",
+      "date": "2026-01-22T10:52:50-05:00"
     },
     {
       "company": "Datadog",
@@ -8413,15 +8427,15 @@
       "company": "Datadog",
       "title": "Strategic Account Executive",
       "place": "Tokyo, Japan",
-      "url": "https://careers.datadoghq.com/detail/8413335/?gh_jid=8413335",
-      "date": "2026-11-26T18:15:30-05:00"
+      "url": "https://careers.datadoghq.com/detail/8421876/?gh_jid=8421876",
+      "date": "2026-11-27T23:18:55-05:00"
     },
     {
       "company": "Datadog",
       "title": "Strategic Account Executive",
-      "place": "Florida, USA, Remote",
-      "url": "https://careers.datadoghq.com/detail/8157360/?gh_jid=8157360",
-      "date": "2026-08-28T17:02:48-04:00"
+      "place": "Tokyo, Japan",
+      "url": "https://careers.datadoghq.com/detail/8413335/?gh_jid=8413335",
+      "date": "2026-11-26T18:15:30-05:00"
     },
     {
       "company": "Datadog",
@@ -8429,69 +8443,6 @@
       "place": "Singapore, Singapore",
       "url": "https://careers.datadoghq.com/detail/7439145/?gh_jid=7439145",
       "date": "2025-12-10T22:15:38-05:00"
-    },
-    {
-      "company": "Datadog",
-      "title": "Strategic Account Executive",
-      "place": "California, USA, Remote",
-      "url": "https://careers.datadoghq.com/detail/7155024/?gh_jid=7155024",
-      "date": "2025-08-12T10:40:20-04:00"
-    },
-    {
-      "company": "Datadog",
-      "title": "Strategic Account Executive",
-      "place": "Seoul, South Korea",
-      "url": "https://careers.datadoghq.com/detail/7142205/?gh_jid=7142205",
-      "date": "2025-09-30T00:15:38-04:00"
-    },
-    {
-      "company": "Datadog",
-      "title": "Strategic Account Executive",
-      "place": "Bangalore, India",
-      "url": "https://careers.datadoghq.com/detail/8184643/?gh_jid=8184643",
-      "date": "2026-09-15T22:44:54-04:00"
-    },
-    {
-      "company": "Datadog",
-      "title": "Strategic Account Executive",
-      "place": "Texas, USA, Remote",
-      "url": "https://careers.datadoghq.com/detail/7134079/?gh_jid=7134079",
-      "date": "2025-08-12T16:36:26-04:00"
-    },
-    {
-      "company": "Datadog",
-      "title": "Strategic Account Executive",
-      "place": "Jakarta, Indonesia",
-      "url": "https://careers.datadoghq.com/detail/7131726/?gh_jid=7131726",
-      "date": "2025-08-14T21:54:04-04:00"
-    },
-    {
-      "company": "Datadog",
-      "title": "Strategic Account Executive",
-      "place": "Washington, USA, Remote",
-      "url": "https://careers.datadoghq.com/detail/7131495/?gh_jid=7131495",
-      "date": "2026-01-23T16:04:00-05:00"
-    },
-    {
-      "company": "Datadog",
-      "title": "Strategic Account Executive",
-      "place": "San Francisco, California, USA",
-      "url": "https://careers.datadoghq.com/detail/7131445/?gh_jid=7131445",
-      "date": "2025-08-21T16:13:22-04:00"
-    },
-    {
-      "company": "Datadog",
-      "title": "Strategic Account Executive",
-      "place": "Mumbai, India",
-      "url": "https://careers.datadoghq.com/detail/8247540/?gh_jid=8247540",
-      "date": "2026-10-12T22:49:41-04:00"
-    },
-    {
-      "company": "Datadog",
-      "title": "Strategic Account Executive",
-      "place": "Chile, Remote",
-      "url": "https://careers.datadoghq.com/detail/7131404/?gh_jid=7131404",
-      "date": "2026-01-22T10:52:50-05:00"
     },
     {
       "company": "Datadog",
@@ -8513,6 +8464,41 @@
       "place": "North Carolina, USA, Remote; South Carolina, USA, Remote",
       "url": "https://careers.datadoghq.com/detail/7131363/?gh_jid=7131363",
       "date": "2025-08-27T09:39:50-04:00"
+    },
+    {
+      "company": "Datadog",
+      "title": "Strategic Account Executive",
+      "place": "San Francisco, California, USA",
+      "url": "https://careers.datadoghq.com/detail/7131445/?gh_jid=7131445",
+      "date": "2025-08-21T16:13:22-04:00"
+    },
+    {
+      "company": "Datadog",
+      "title": "Strategic Account Executive",
+      "place": "California, USA, Remote",
+      "url": "https://careers.datadoghq.com/detail/7155024/?gh_jid=7155024",
+      "date": "2025-08-12T10:40:20-04:00"
+    },
+    {
+      "company": "Datadog",
+      "title": "Strategic Account Executive",
+      "place": "Seoul, South Korea",
+      "url": "https://careers.datadoghq.com/detail/7142205/?gh_jid=7142205",
+      "date": "2025-09-30T00:15:38-04:00"
+    },
+    {
+      "company": "Datadog",
+      "title": "Strategic Account Executive",
+      "place": "Jakarta, Indonesia",
+      "url": "https://careers.datadoghq.com/detail/7131726/?gh_jid=7131726",
+      "date": "2025-08-14T21:54:04-04:00"
+    },
+    {
+      "company": "Datadog",
+      "title": "Strategic Account Executive",
+      "place": "Texas, USA, Remote",
+      "url": "https://careers.datadoghq.com/detail/7134079/?gh_jid=7134079",
+      "date": "2025-08-12T16:36:26-04:00"
     },
     {
       "company": "Datadog",
@@ -8558,6 +8544,20 @@
     },
     {
       "company": "Datadog",
+      "title": "Strategic Account Executive",
+      "place": "Florida, USA, Remote",
+      "url": "https://careers.datadoghq.com/detail/8157360/?gh_jid=8157360",
+      "date": "2026-08-28T17:02:48-04:00"
+    },
+    {
+      "company": "Datadog",
+      "title": "Strategic Account Executive",
+      "place": "Mumbai, India",
+      "url": "https://careers.datadoghq.com/detail/8247540/?gh_jid=8247540",
+      "date": "2026-10-12T22:49:41-04:00"
+    },
+    {
+      "company": "Datadog",
       "title": "Strategic Account Executive ",
       "place": "Colombia, Remote",
       "url": "https://careers.datadoghq.com/detail/8356637/?gh_jid=8356637",
@@ -8593,31 +8593,10 @@
     },
     {
       "company": "Datadog",
-      "title": "Strategic Account Executive - Israel",
-      "place": "Israel, Remote",
-      "url": "https://careers.datadoghq.com/detail/7297575/?gh_jid=7297575",
-      "date": "2025-12-08T09:48:20-05:00"
-    },
-    {
-      "company": "Datadog",
-      "title": "Strategic Account Executive (Italy)",
-      "place": "Italy, Remote",
-      "url": "https://careers.datadoghq.com/detail/5742916/?gh_jid=5742916",
-      "date": "2024-03-07T04:35:49-05:00"
-    },
-    {
-      "company": "Datadog",
       "title": "Strategic Account Executive (Malaysia Market)",
       "place": "Singapore, Singapore",
       "url": "https://careers.datadoghq.com/detail/8247518/?gh_jid=8247518",
       "date": "2026-10-18T23:27:23-04:00"
-    },
-    {
-      "company": "Datadog",
-      "title": "Strategic Account Executive - Paris",
-      "place": "Paris, France",
-      "url": "https://careers.datadoghq.com/detail/7101117/?gh_jid=7101117",
-      "date": "2025-11-13T06:40:10-05:00"
     },
     {
       "company": "Datadog",
@@ -8630,15 +8609,15 @@
       "company": "Datadog",
       "title": "Strategic Account Executive, Public Sector Japan, FED",
       "place": "Tokyo, Japan",
-      "url": "https://careers.datadoghq.com/detail/7439149/?gh_jid=7439149",
-      "date": "2026-01-07T01:00:56-05:00"
+      "url": "https://careers.datadoghq.com/detail/7439569/?gh_jid=7439569",
+      "date": "2026-01-07T01:00:53-05:00"
     },
     {
       "company": "Datadog",
       "title": "Strategic Account Executive, Public Sector Japan, FED",
       "place": "Tokyo, Japan",
-      "url": "https://careers.datadoghq.com/detail/7439569/?gh_jid=7439569",
-      "date": "2026-01-07T01:00:53-05:00"
+      "url": "https://careers.datadoghq.com/detail/7439149/?gh_jid=7439149",
+      "date": "2026-01-07T01:00:56-05:00"
     },
     {
       "company": "Datadog",
@@ -8646,13 +8625,6 @@
       "place": "Riyadh, Saudi Arabia",
       "url": "https://careers.datadoghq.com/detail/7338800/?gh_jid=7338800",
       "date": "2026-04-14T08:07:12-04:00"
-    },
-    {
-      "company": "Datadog",
-      "title": "Strategic Account Executive (SLED)",
-      "place": "Illinois, USA, Remote; Texas, USA, Remote; Utah, USA, Remote",
-      "url": "https://careers.datadoghq.com/detail/7453034/?gh_jid=7453034",
-      "date": "2026-01-20T15:11:23-05:00"
     },
     {
       "company": "Datadog",
@@ -8667,6 +8639,13 @@
       "place": "California, USA, Remote",
       "url": "https://careers.datadoghq.com/detail/6430945/?gh_jid=6430945",
       "date": "2025-02-04T17:04:13-05:00"
+    },
+    {
+      "company": "Datadog",
+      "title": "Strategic Account Executive (SLED)",
+      "place": "Illinois, USA, Remote; Texas, USA, Remote; Utah, USA, Remote",
+      "url": "https://careers.datadoghq.com/detail/7453034/?gh_jid=7453034",
+      "date": "2026-01-20T15:11:23-05:00"
     },
     {
       "company": "Datadog",
@@ -8734,7 +8713,7 @@
     {
       "company": "Datadog",
       "title": "Technical Account Manager 3 - Denver",
-      "place": "Denver, Colorado, USA",
+      "place": "New York, New York, USA",
       "url": "https://careers.datadoghq.com/detail/8350824/?gh_jid=8350824",
       "date": "2026-11-09T10:16:59-05:00"
     },
@@ -8744,13 +8723,6 @@
       "place": "Dublin, Ireland; London, United Kingdom",
       "url": "https://careers.datadoghq.com/detail/8359575/?gh_jid=8359575",
       "date": "2026-11-23T06:14:40-05:00"
-    },
-    {
-      "company": "Datadog",
-      "title": "Technical Account Manager 3 - East",
-      "place": "Boston, Massachusetts, USA; New York, New York, USA",
-      "url": "https://careers.datadoghq.com/detail/8046392/?gh_jid=8046392",
-      "date": "2026-07-06T13:33:15-04:00"
     },
     {
       "company": "Datadog",
@@ -8803,13 +8775,6 @@
     },
     {
       "company": "Datadog",
-      "title": "Video Script Writer",
-      "place": "New York, New York, USA",
-      "url": "https://careers.datadoghq.com/detail/8346246/?gh_jid=8346246",
-      "date": "2026-11-02T15:33:55-05:00"
-    },
-    {
-      "company": "Datadog",
       "title": "VP, Investor Relations",
       "place": "New York, New York, USA",
       "url": "https://careers.datadoghq.com/detail/8243782/?gh_jid=8243782",
@@ -8825,9 +8790,9 @@
     {
       "company": "Elastic",
       "title": "Backend Software Engineer - Response Ops (Application Experience)",
-      "place": "Greece",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8501881&gh_jid=8501881",
-      "date": "2026-12-18T14:51:25-05:00"
+      "place": "Portugal",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8501880&gh_jid=8501880",
+      "date": "2026-12-18T14:51:23-05:00"
     },
     {
       "company": "Elastic",
@@ -8839,9 +8804,9 @@
     {
       "company": "Elastic",
       "title": "Backend Software Engineer - Response Ops (Application Experience)",
-      "place": "Portugal",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8501880&gh_jid=8501880",
-      "date": "2026-12-18T14:51:23-05:00"
+      "place": "Greece",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8501881&gh_jid=8501881",
+      "date": "2026-12-18T14:51:25-05:00"
     },
     {
       "company": "Elastic",
@@ -8958,6 +8923,13 @@
     {
       "company": "Elastic",
       "title": "Enterprise Account Executive",
+      "place": "Germany",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8176627&gh_jid=8176627",
+      "date": "2026-09-18T06:02:03-04:00"
+    },
+    {
+      "company": "Elastic",
+      "title": "Enterprise Account Executive",
       "place": "South Korea",
       "url": "https://jobs.elastic.co/jobs?gh_jid=8186104&gh_jid=8186104",
       "date": "2026-09-11T08:29:37-04:00"
@@ -8968,13 +8940,6 @@
       "place": "Italy",
       "url": "https://jobs.elastic.co/jobs?gh_jid=8377647&gh_jid=8377647",
       "date": "2026-11-11T07:16:46-05:00"
-    },
-    {
-      "company": "Elastic",
-      "title": "Enterprise Account Executive",
-      "place": "Germany",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8176627&gh_jid=8176627",
-      "date": "2026-09-18T06:02:03-04:00"
     },
     {
       "company": "Elastic",
@@ -9076,6 +9041,13 @@
     },
     {
       "company": "Elastic",
+      "title": "Enterprise Account Manager - Singapore (Telco & Enterprise)",
+      "place": "Singapore",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8509488&gh_jid=8509488",
+      "date": "2026-12-23T10:11:25-05:00"
+    },
+    {
+      "company": "Elastic",
       "title": "Federal Account Executive - Department of Justice",
       "place": "Washington, DC, United States",
       "url": "https://jobs.elastic.co/jobs?gh_jid=8457569&gh_jid=8457569",
@@ -9118,13 +9090,6 @@
     },
     {
       "company": "Elastic",
-      "title": "Full Stack Technical Developer",
-      "place": "Costa Rica",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8281841&gh_jid=8281841",
-      "date": "2026-11-05T16:28:11-05:00"
-    },
-    {
-      "company": "Elastic",
       "title": "Global Partner Services - Lead",
       "place": "United States",
       "url": "https://jobs.elastic.co/jobs?gh_jid=8459146&gh_jid=8459146",
@@ -9154,16 +9119,16 @@
     {
       "company": "Elastic",
       "title": "Inside Account Executive (Hunter AE) - Central",
-      "place": "Illinois, United States",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=7776121&gh_jid=7776121",
-      "date": "2026-04-10T16:53:38-04:00"
+      "place": "Texas, United States",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8393700&gh_jid=8393700",
+      "date": "2026-11-16T13:34:12-05:00"
     },
     {
       "company": "Elastic",
       "title": "Inside Account Executive (Hunter AE) - Central",
-      "place": "Texas, United States",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8393700&gh_jid=8393700",
-      "date": "2026-11-16T13:34:12-05:00"
+      "place": "Illinois, United States",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=7776121&gh_jid=7776121",
+      "date": "2026-04-10T16:53:38-04:00"
     },
     {
       "company": "Elastic",
@@ -9231,16 +9196,16 @@
     {
       "company": "Elastic",
       "title": "Manager, Salesforce Revenue Cloud",
-      "place": "India",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8414808&gh_jid=8414808",
-      "date": "2026-11-24T16:24:01-05:00"
+      "place": "United States",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8207937&gh_jid=8207937",
+      "date": "2026-09-18T10:27:13-04:00"
     },
     {
       "company": "Elastic",
       "title": "Manager, Salesforce Revenue Cloud",
-      "place": "United States",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8207937&gh_jid=8207937",
-      "date": "2026-09-18T10:27:13-04:00"
+      "place": "India",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8414808&gh_jid=8414808",
+      "date": "2026-11-24T16:24:01-05:00"
     },
     {
       "company": "Elastic",
@@ -9259,9 +9224,9 @@
     {
       "company": "Elastic",
       "title": "Mid Market Account Executive",
-      "place": "United Kingdom",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8158597&gh_jid=8158597",
-      "date": "2026-08-27T13:20:19-04:00"
+      "place": "Germany",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8281119&gh_jid=8281119",
+      "date": "2026-10-21T04:22:24-04:00"
     },
     {
       "company": "Elastic",
@@ -9273,9 +9238,9 @@
     {
       "company": "Elastic",
       "title": "Mid Market Account Executive",
-      "place": "Germany",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8281119&gh_jid=8281119",
-      "date": "2026-10-21T04:22:24-04:00"
+      "place": "United Kingdom",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8158597&gh_jid=8158597",
+      "date": "2026-08-27T13:20:19-04:00"
     },
     {
       "company": "Elastic",
@@ -9371,16 +9336,16 @@
     {
       "company": "Elastic",
       "title": "Principal AI Ecosystem Architect - OpenAI/Anthropic",
-      "place": "San Francisco, CA",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8047165&gh_jid=8047165",
-      "date": "2026-07-14T18:52:27-04:00"
+      "place": "Washington, United States",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8065489&gh_jid=8065489",
+      "date": "2026-07-14T18:52:45-04:00"
     },
     {
       "company": "Elastic",
       "title": "Principal AI Ecosystem Architect - OpenAI/Anthropic",
-      "place": "Washington, United States",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8065489&gh_jid=8065489",
-      "date": "2026-07-14T18:52:45-04:00"
+      "place": "San Francisco, CA",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8047165&gh_jid=8047165",
+      "date": "2026-07-14T18:52:27-04:00"
     },
     {
       "company": "Elastic",
@@ -9406,23 +9371,16 @@
     {
       "company": "Elastic",
       "title": "Principal Java Engineer - Distributed Systems, Serverless - Elasticsearch",
+      "place": "Romania",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8378140&gh_jid=8378140",
+      "date": "2026-11-11T06:40:22-05:00"
+    },
+    {
+      "company": "Elastic",
+      "title": "Principal Java Engineer - Distributed Systems, Serverless - Elasticsearch",
       "place": "Greece",
       "url": "https://jobs.elastic.co/jobs?gh_jid=8378132&gh_jid=8378132",
       "date": "2026-11-11T06:40:11-05:00"
-    },
-    {
-      "company": "Elastic",
-      "title": "Principal Java Engineer - Distributed Systems, Serverless - Elasticsearch",
-      "place": "Switzerland",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8352578&gh_jid=8352578",
-      "date": "2026-11-04T09:17:49-05:00"
-    },
-    {
-      "company": "Elastic",
-      "title": "Principal Java Engineer - Distributed Systems, Serverless - Elasticsearch",
-      "place": "United Kingdom",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8352581&gh_jid=8352581",
-      "date": "2026-11-04T09:17:51-05:00"
     },
     {
       "company": "Elastic",
@@ -9434,9 +9392,30 @@
     {
       "company": "Elastic",
       "title": "Principal Java Engineer - Distributed Systems, Serverless - Elasticsearch",
+      "place": "United Kingdom",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8352581&gh_jid=8352581",
+      "date": "2026-11-04T09:17:51-05:00"
+    },
+    {
+      "company": "Elastic",
+      "title": "Principal Java Engineer - Distributed Systems, Serverless - Elasticsearch",
+      "place": "Spain",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8378143&gh_jid=8378143",
+      "date": "2026-11-11T06:40:24-05:00"
+    },
+    {
+      "company": "Elastic",
+      "title": "Principal Java Engineer - Distributed Systems, Serverless - Elasticsearch",
       "place": "United States",
       "url": "https://jobs.elastic.co/jobs?gh_jid=8378131&gh_jid=8378131",
       "date": "2026-11-11T06:40:08-05:00"
+    },
+    {
+      "company": "Elastic",
+      "title": "Principal Java Engineer - Distributed Systems, Serverless - Elasticsearch",
+      "place": "Switzerland",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8352578&gh_jid=8352578",
+      "date": "2026-11-04T09:17:49-05:00"
     },
     {
       "company": "Elastic",
@@ -9458,20 +9437,6 @@
       "place": "Portugal",
       "url": "https://jobs.elastic.co/jobs?gh_jid=8378139&gh_jid=8378139",
       "date": "2026-11-11T06:40:19-05:00"
-    },
-    {
-      "company": "Elastic",
-      "title": "Principal Java Engineer - Distributed Systems, Serverless - Elasticsearch",
-      "place": "Romania",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8378140&gh_jid=8378140",
-      "date": "2026-11-11T06:40:22-05:00"
-    },
-    {
-      "company": "Elastic",
-      "title": "Principal Java Engineer - Distributed Systems, Serverless - Elasticsearch",
-      "place": "Spain",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8378143&gh_jid=8378143",
-      "date": "2026-11-11T06:40:24-05:00"
     },
     {
       "company": "Elastic",
@@ -9581,23 +9546,9 @@
     {
       "company": "Elastic",
       "title": "Principal Software Engineer - Vector Search - Elasticsearch",
-      "place": "Norway",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8407516&gh_jid=8407516",
-      "date": "2026-11-20T18:18:32-05:00"
-    },
-    {
-      "company": "Elastic",
-      "title": "Principal Software Engineer - Vector Search - Elasticsearch",
       "place": "Greece",
       "url": "https://jobs.elastic.co/jobs?gh_jid=8407511&gh_jid=8407511",
       "date": "2026-11-20T18:17:59-05:00"
-    },
-    {
-      "company": "Elastic",
-      "title": "Principal Software Engineer - Vector Search - Elasticsearch",
-      "place": "United States",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8407503&gh_jid=8407503",
-      "date": "2026-11-20T18:09:12-05:00"
     },
     {
       "company": "Elastic",
@@ -9609,16 +9560,23 @@
     {
       "company": "Elastic",
       "title": "Principal Software Engineer - Vector Search - Elasticsearch",
-      "place": "Portugal",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8407520&gh_jid=8407520",
-      "date": "2026-11-20T18:18:54-05:00"
+      "place": "Norway",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8407516&gh_jid=8407516",
+      "date": "2026-11-20T18:18:32-05:00"
     },
     {
       "company": "Elastic",
       "title": "Principal Software Engineer - Vector Search - Elasticsearch",
-      "place": "Hungary",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8407512&gh_jid=8407512",
-      "date": "2026-11-20T18:18:12-05:00"
+      "place": "Poland",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8407519&gh_jid=8407519",
+      "date": "2026-11-20T18:18:42-05:00"
+    },
+    {
+      "company": "Elastic",
+      "title": "Principal Software Engineer - Vector Search - Elasticsearch",
+      "place": "Portugal",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8407520&gh_jid=8407520",
+      "date": "2026-11-20T18:18:54-05:00"
     },
     {
       "company": "Elastic",
@@ -9644,16 +9602,16 @@
     {
       "company": "Elastic",
       "title": "Principal Software Engineer - Vector Search - Elasticsearch",
-      "place": "Poland",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8407519&gh_jid=8407519",
-      "date": "2026-11-20T18:18:42-05:00"
+      "place": "United States",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8407503&gh_jid=8407503",
+      "date": "2026-11-20T18:09:12-05:00"
     },
     {
       "company": "Elastic",
-      "title": "Principal Solution Architect",
-      "place": "Seoul, South Korea",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8382577&gh_jid=8382577",
-      "date": "2026-11-20T05:53:58-05:00"
+      "title": "Principal Software Engineer - Vector Search - Elasticsearch",
+      "place": "Hungary",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8407512&gh_jid=8407512",
+      "date": "2026-11-20T18:18:12-05:00"
     },
     {
       "company": "Elastic",
@@ -9661,6 +9619,13 @@
       "place": "Indonesia",
       "url": "https://jobs.elastic.co/jobs?gh_jid=8382575&gh_jid=8382575",
       "date": "2026-11-20T05:51:40-05:00"
+    },
+    {
+      "company": "Elastic",
+      "title": "Principal Solution Architect",
+      "place": "Seoul, South Korea",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8382577&gh_jid=8382577",
+      "date": "2026-11-20T05:53:58-05:00"
     },
     {
       "company": "Elastic",
@@ -9812,20 +9777,20 @@
     {
       "company": "Elastic",
       "title": "Sales Specialist - Security",
-      "place": "Tokyo, Japan",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8303379&gh_jid=8303379",
-      "date": "2026-10-27T04:42:37-04:00"
-    },
-    {
-      "company": "Elastic",
-      "title": "Sales Specialist - Security",
       "place": "The Netherlands",
       "url": "https://jobs.elastic.co/jobs?gh_jid=8303381&gh_jid=8303381",
       "date": "2026-10-21T05:07:01-04:00"
     },
     {
       "company": "Elastic",
-      "title": "Security Specialist Account Executive",
+      "title": "Sales Specialist - Security",
+      "place": "Tokyo, Japan",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8303379&gh_jid=8303379",
+      "date": "2026-10-27T04:42:37-04:00"
+    },
+    {
+      "company": "Elastic",
+      "title": "Security Sales Specialist",
       "place": "Singapore",
       "url": "https://jobs.elastic.co/jobs?gh_jid=8382872&gh_jid=8382872",
       "date": "2026-11-24T23:57:42-05:00"
@@ -9854,27 +9819,6 @@
     {
       "company": "Elastic",
       "title": "Senior Developer Advocate",
-      "place": "Greece",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8283694&gh_jid=8283694",
-      "date": "2026-10-14T22:04:31-04:00"
-    },
-    {
-      "company": "Elastic",
-      "title": "Senior Developer Advocate",
-      "place": "Spain",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8283666&gh_jid=8283666",
-      "date": "2026-10-14T22:04:27-04:00"
-    },
-    {
-      "company": "Elastic",
-      "title": "Senior Developer Advocate",
-      "place": "Ireland",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8283713&gh_jid=8283713",
-      "date": "2026-10-14T22:04:33-04:00"
-    },
-    {
-      "company": "Elastic",
-      "title": "Senior Developer Advocate",
       "place": "Poland",
       "url": "https://jobs.elastic.co/jobs?gh_jid=8283717&gh_jid=8283717",
       "date": "2026-10-14T22:04:35-04:00"
@@ -9885,6 +9829,20 @@
       "place": "Portugal",
       "url": "https://jobs.elastic.co/jobs?gh_jid=8283719&gh_jid=8283719",
       "date": "2026-10-14T22:04:38-04:00"
+    },
+    {
+      "company": "Elastic",
+      "title": "Senior Developer Advocate",
+      "place": "New York, United States",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8237783&gh_jid=8237783",
+      "date": "2026-10-15T06:30:10-04:00"
+    },
+    {
+      "company": "Elastic",
+      "title": "Senior Developer Advocate",
+      "place": "Ireland",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8283713&gh_jid=8283713",
+      "date": "2026-10-14T22:04:33-04:00"
     },
     {
       "company": "Elastic",
@@ -9903,9 +9861,9 @@
     {
       "company": "Elastic",
       "title": "Senior Developer Advocate",
-      "place": "New York, United States",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8237783&gh_jid=8237783",
-      "date": "2026-10-15T06:30:10-04:00"
+      "place": "Spain",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8283666&gh_jid=8283666",
+      "date": "2026-10-14T22:04:27-04:00"
     },
     {
       "company": "Elastic",
@@ -9916,10 +9874,10 @@
     },
     {
       "company": "Elastic",
-      "title": "Senior Director of Product Management, Endpoint Security & XDR",
-      "place": "Canada",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8214187&gh_jid=8214187",
-      "date": "2026-09-18T14:22:32-04:00"
+      "title": "Senior Developer Advocate",
+      "place": "Greece",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8283694&gh_jid=8283694",
+      "date": "2026-10-14T22:04:31-04:00"
     },
     {
       "company": "Elastic",
@@ -9927,6 +9885,13 @@
       "place": "United States",
       "url": "https://jobs.elastic.co/jobs?gh_jid=8214106&gh_jid=8214106",
       "date": "2026-09-18T14:21:56-04:00"
+    },
+    {
+      "company": "Elastic",
+      "title": "Senior Director of Product Management, Endpoint Security & XDR",
+      "place": "Canada",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8214187&gh_jid=8214187",
+      "date": "2026-09-18T14:22:32-04:00"
     },
     {
       "company": "Elastic",
@@ -9938,16 +9903,16 @@
     {
       "company": "Elastic",
       "title": "Senior Full Stack Engineer - Observability",
-      "place": "Greece",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8446448&gh_jid=8446448",
-      "date": "2026-12-04T08:42:51-05:00"
+      "place": "Spain",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8245848&gh_jid=8245848",
+      "date": "2026-12-04T08:42:21-05:00"
     },
     {
       "company": "Elastic",
       "title": "Senior Full Stack Engineer - Observability",
-      "place": "Spain",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8245848&gh_jid=8245848",
-      "date": "2026-12-04T08:42:21-05:00"
+      "place": "Greece",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8446448&gh_jid=8446448",
+      "date": "2026-12-04T08:42:51-05:00"
     },
     {
       "company": "Elastic",
@@ -9959,16 +9924,16 @@
     {
       "company": "Elastic",
       "title": "Senior Go/Kubernetes Engineer - Core/Infra -  Elasticsearch",
-      "place": "Canada",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8352187&gh_jid=8352187",
-      "date": "2026-11-04T04:48:25-05:00"
+      "place": "United States",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8126357&gh_jid=8126357",
+      "date": "2026-11-04T04:23:24-05:00"
     },
     {
       "company": "Elastic",
       "title": "Senior Go/Kubernetes Engineer - Core/Infra -  Elasticsearch",
-      "place": "United States",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8126357&gh_jid=8126357",
-      "date": "2026-11-04T04:23:24-05:00"
+      "place": "Canada",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8352187&gh_jid=8352187",
+      "date": "2026-11-04T04:48:25-05:00"
     },
     {
       "company": "Elastic",
@@ -10001,34 +9966,6 @@
     {
       "company": "Elastic",
       "title": "Senior Java Engineer - Distributed Systems, Serverless - Elasticsearch",
-      "place": "Greece",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8378076&gh_jid=8378076",
-      "date": "2026-11-11T06:30:50-05:00"
-    },
-    {
-      "company": "Elastic",
-      "title": "Senior Java Engineer - Distributed Systems, Serverless - Elasticsearch",
-      "place": "Ireland",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8378079&gh_jid=8378079",
-      "date": "2026-11-11T06:30:52-05:00"
-    },
-    {
-      "company": "Elastic",
-      "title": "Senior Java Engineer - Distributed Systems, Serverless - Elasticsearch",
-      "place": "Norway",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8378080&gh_jid=8378080",
-      "date": "2026-11-11T06:30:54-05:00"
-    },
-    {
-      "company": "Elastic",
-      "title": "Senior Java Engineer - Distributed Systems, Serverless - Elasticsearch",
-      "place": "Portugal",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8378081&gh_jid=8378081",
-      "date": "2026-11-11T06:30:56-05:00"
-    },
-    {
-      "company": "Elastic",
-      "title": "Senior Java Engineer - Distributed Systems, Serverless - Elasticsearch",
       "place": "Romania",
       "url": "https://jobs.elastic.co/jobs?gh_jid=8378082&gh_jid=8378082",
       "date": "2026-11-11T06:30:58-05:00"
@@ -10043,9 +9980,37 @@
     {
       "company": "Elastic",
       "title": "Senior Java Engineer - Distributed Systems, Serverless - Elasticsearch",
-      "place": "Switzerland",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8315564&gh_jid=8315564",
-      "date": "2026-10-22T15:30:05-04:00"
+      "place": "Portugal",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8378081&gh_jid=8378081",
+      "date": "2026-11-11T06:30:56-05:00"
+    },
+    {
+      "company": "Elastic",
+      "title": "Senior Java Engineer - Distributed Systems, Serverless - Elasticsearch",
+      "place": "Norway",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8378080&gh_jid=8378080",
+      "date": "2026-11-11T06:30:54-05:00"
+    },
+    {
+      "company": "Elastic",
+      "title": "Senior Java Engineer - Distributed Systems, Serverless - Elasticsearch",
+      "place": "Ireland",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8378079&gh_jid=8378079",
+      "date": "2026-11-11T06:30:52-05:00"
+    },
+    {
+      "company": "Elastic",
+      "title": "Senior Java Engineer - Distributed Systems, Serverless - Elasticsearch",
+      "place": "Greece",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8378076&gh_jid=8378076",
+      "date": "2026-11-11T06:30:50-05:00"
+    },
+    {
+      "company": "Elastic",
+      "title": "Senior Java Engineer - Distributed Systems, Serverless - Elasticsearch",
+      "place": "Spain",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8378074&gh_jid=8378074",
+      "date": "2026-11-11T06:30:48-05:00"
     },
     {
       "company": "Elastic",
@@ -10057,16 +10022,9 @@
     {
       "company": "Elastic",
       "title": "Senior Java Engineer - Distributed Systems, Serverless - Elasticsearch",
-      "place": "Spain",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8378074&gh_jid=8378074",
-      "date": "2026-11-11T06:30:48-05:00"
-    },
-    {
-      "company": "Elastic",
-      "title": "Senior Java Engineer - Security - Elasticsearch",
-      "place": "Israel",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8355152&gh_jid=8355152",
-      "date": "2026-11-05T05:47:58-05:00"
+      "place": "Switzerland",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8315564&gh_jid=8315564",
+      "date": "2026-10-22T15:30:05-04:00"
     },
     {
       "company": "Elastic",
@@ -10074,6 +10032,13 @@
       "place": "Canada",
       "url": "https://jobs.elastic.co/jobs?gh_jid=8355143&gh_jid=8355143",
       "date": "2026-11-05T05:46:54-05:00"
+    },
+    {
+      "company": "Elastic",
+      "title": "Senior Java Engineer - Security - Elasticsearch",
+      "place": "Israel",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8355152&gh_jid=8355152",
+      "date": "2026-11-05T05:47:58-05:00"
     },
     {
       "company": "Elastic",
@@ -10106,13 +10071,6 @@
     {
       "company": "Elastic",
       "title": "Senior Manager, Endpoint Protections",
-      "place": "Canada",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8161819&gh_jid=8161819",
-      "date": "2026-08-27T11:12:50-04:00"
-    },
-    {
-      "company": "Elastic",
-      "title": "Senior Manager, Endpoint Protections",
       "place": "United States",
       "url": "https://jobs.elastic.co/jobs?gh_jid=8119448&gh_jid=8119448",
       "date": "2026-08-11T09:27:01-04:00"
@@ -10120,9 +10078,23 @@
     {
       "company": "Elastic",
       "title": "Senior Manager, Endpoint Protections",
+      "place": "Canada",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8161819&gh_jid=8161819",
+      "date": "2026-08-27T11:12:50-04:00"
+    },
+    {
+      "company": "Elastic",
+      "title": "Senior Manager, Endpoint Protections",
       "place": "Spain",
       "url": "https://jobs.elastic.co/jobs?gh_jid=8161821&gh_jid=8161821",
       "date": "2026-08-27T11:13:29-04:00"
+    },
+    {
+      "company": "Elastic",
+      "title": "Senior Manager, External Communications",
+      "place": "United Kingdom",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8510272&gh_jid=8510272",
+      "date": "2026-12-22T18:53:05-05:00"
     },
     {
       "company": "Elastic",
@@ -10134,16 +10106,16 @@
     {
       "company": "Elastic",
       "title": "Senior Partner Solutions Architect",
-      "place": "Singapore",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8433032&gh_jid=8433032",
-      "date": "2026-12-09T04:58:57-05:00"
+      "place": "Bangalore, India",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8226083&gh_jid=8226083",
+      "date": "2026-09-25T03:59:55-04:00"
     },
     {
       "company": "Elastic",
       "title": "Senior Partner Solutions Architect",
-      "place": "Bangalore, India",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8226083&gh_jid=8226083",
-      "date": "2026-09-25T03:59:55-04:00"
+      "place": "Singapore",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8433032&gh_jid=8433032",
+      "date": "2026-12-09T04:58:57-05:00"
     },
     {
       "company": "Elastic",
@@ -10155,23 +10127,16 @@
     {
       "company": "Elastic",
       "title": "Senior Procurement Attorney",
-      "place": "Canada",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8496639&gh_jid=8496639",
-      "date": "2026-12-16T15:36:07-05:00"
-    },
-    {
-      "company": "Elastic",
-      "title": "Senior Procurement Attorney",
       "place": "United States",
       "url": "https://jobs.elastic.co/jobs?gh_jid=8495652&gh_jid=8495652",
       "date": "2026-12-16T15:34:17-05:00"
     },
     {
       "company": "Elastic",
-      "title": "Senior Product Design Manager",
-      "place": "United States",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8488753&gh_jid=8488753",
-      "date": "2026-12-16T10:08:03-05:00"
+      "title": "Senior Procurement Attorney",
+      "place": "Canada",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8496639&gh_jid=8496639",
+      "date": "2026-12-16T15:36:07-05:00"
     },
     {
       "company": "Elastic",
@@ -10182,10 +10147,10 @@
     },
     {
       "company": "Elastic",
-      "title": "Senior Product Manager (Product Operations and Analytics) - Security Solutions",
-      "place": "United Kingdom",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8507448&gh_jid=8507448",
-      "date": "2026-12-21T17:08:52-05:00"
+      "title": "Senior Product Design Manager",
+      "place": "United States",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8488753&gh_jid=8488753",
+      "date": "2026-12-16T10:08:03-05:00"
     },
     {
       "company": "Elastic",
@@ -10204,30 +10169,23 @@
     {
       "company": "Elastic",
       "title": "Senior Product Manager (Product Operations and Analytics) - Security Solutions",
-      "place": "Spain",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8507430&gh_jid=8507430",
-      "date": "2026-12-21T17:08:36-05:00"
-    },
-    {
-      "company": "Elastic",
-      "title": "Senior Product Manager (Product Operations and Analytics) - Security Solutions",
-      "place": "Greece",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8507431&gh_jid=8507431",
-      "date": "2026-12-21T17:08:38-05:00"
-    },
-    {
-      "company": "Elastic",
-      "title": "Senior Product Manager (Product Operations and Analytics) - Security Solutions",
-      "place": "Ireland",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8507433&gh_jid=8507433",
-      "date": "2026-12-21T17:08:40-05:00"
-    },
-    {
-      "company": "Elastic",
-      "title": "Senior Product Manager (Product Operations and Analytics) - Security Solutions",
       "place": "Poland",
       "url": "https://jobs.elastic.co/jobs?gh_jid=8507438&gh_jid=8507438",
       "date": "2026-12-21T17:08:42-05:00"
+    },
+    {
+      "company": "Elastic",
+      "title": "Senior Product Manager (Product Operations and Analytics) - Security Solutions",
+      "place": "United Kingdom",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8507448&gh_jid=8507448",
+      "date": "2026-12-21T17:08:52-05:00"
+    },
+    {
+      "company": "Elastic",
+      "title": "Senior Product Manager (Product Operations and Analytics) - Security Solutions",
+      "place": "Israel",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8507445&gh_jid=8507445",
+      "date": "2026-12-21T17:08:50-05:00"
     },
     {
       "company": "Elastic",
@@ -10246,44 +10204,37 @@
     {
       "company": "Elastic",
       "title": "Senior Product Manager (Product Operations and Analytics) - Security Solutions",
+      "place": "Ireland",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8507433&gh_jid=8507433",
+      "date": "2026-12-21T17:08:40-05:00"
+    },
+    {
+      "company": "Elastic",
+      "title": "Senior Product Manager (Product Operations and Analytics) - Security Solutions",
+      "place": "Greece",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8507431&gh_jid=8507431",
+      "date": "2026-12-21T17:08:38-05:00"
+    },
+    {
+      "company": "Elastic",
+      "title": "Senior Product Manager (Product Operations and Analytics) - Security Solutions",
+      "place": "Spain",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8507430&gh_jid=8507430",
+      "date": "2026-12-21T17:08:36-05:00"
+    },
+    {
+      "company": "Elastic",
+      "title": "Senior Product Manager (Product Operations and Analytics) - Security Solutions",
       "place": "Portugal",
       "url": "https://jobs.elastic.co/jobs?gh_jid=8507443&gh_jid=8507443",
       "date": "2026-12-21T17:08:48-05:00"
     },
     {
       "company": "Elastic",
-      "title": "Senior Product Manager (Product Operations and Analytics) - Security Solutions",
-      "place": "Israel",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8507445&gh_jid=8507445",
-      "date": "2026-12-21T17:08:50-05:00"
-    },
-    {
-      "company": "Elastic",
       "title": "Senior Product Manager - Self service cloud",
-      "place": "Canada",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8464079&gh_jid=8464079",
-      "date": "2026-12-08T13:19:24-05:00"
-    },
-    {
-      "company": "Elastic",
-      "title": "Senior Product Manager - Self service cloud",
-      "place": "Portugal",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8041208&gh_jid=8041208",
-      "date": "2026-07-01T07:49:19-04:00"
-    },
-    {
-      "company": "Elastic",
-      "title": "Senior Product Manager - Self service cloud",
-      "place": "Hungary",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8041209&gh_jid=8041209",
-      "date": "2026-07-01T07:49:43-04:00"
-    },
-    {
-      "company": "Elastic",
-      "title": "Senior Product Manager - Self service cloud",
-      "place": "United States",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8464080&gh_jid=8464080",
-      "date": "2026-12-08T13:19:26-05:00"
+      "place": "United Kingdom",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8041210&gh_jid=8041210",
+      "date": "2026-07-01T07:50:14-04:00"
     },
     {
       "company": "Elastic",
@@ -10295,9 +10246,9 @@
     {
       "company": "Elastic",
       "title": "Senior Product Manager - Self service cloud",
-      "place": "United Kingdom",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8041210&gh_jid=8041210",
-      "date": "2026-07-01T07:50:14-04:00"
+      "place": "Hungary",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8041209&gh_jid=8041209",
+      "date": "2026-07-01T07:49:43-04:00"
     },
     {
       "company": "Elastic",
@@ -10319,6 +10270,27 @@
       "place": "Poland",
       "url": "https://jobs.elastic.co/jobs?gh_jid=8203528&gh_jid=8203528",
       "date": "2026-12-08T13:19:21-05:00"
+    },
+    {
+      "company": "Elastic",
+      "title": "Senior Product Manager - Self service cloud",
+      "place": "Portugal",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8041208&gh_jid=8041208",
+      "date": "2026-07-01T07:49:19-04:00"
+    },
+    {
+      "company": "Elastic",
+      "title": "Senior Product Manager - Self service cloud",
+      "place": "United States",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8464080&gh_jid=8464080",
+      "date": "2026-12-08T13:19:26-05:00"
+    },
+    {
+      "company": "Elastic",
+      "title": "Senior Product Manager - Self service cloud",
+      "place": "Canada",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8464079&gh_jid=8464079",
+      "date": "2026-12-08T13:19:24-05:00"
     },
     {
       "company": "Elastic",
@@ -10344,16 +10316,16 @@
     {
       "company": "Elastic",
       "title": "Senior Security Research Engineer",
-      "place": "Spain",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8161837&gh_jid=8161837",
-      "date": "2026-08-27T11:20:00-04:00"
+      "place": "Canada",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8161836&gh_jid=8161836",
+      "date": "2026-08-27T11:19:36-04:00"
     },
     {
       "company": "Elastic",
       "title": "Senior Security Research Engineer",
-      "place": "Canada",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8161836&gh_jid=8161836",
-      "date": "2026-08-27T11:19:36-04:00"
+      "place": "Spain",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8161837&gh_jid=8161837",
+      "date": "2026-08-27T11:20:00-04:00"
     },
     {
       "company": "Elastic",
@@ -10385,6 +10357,13 @@
     },
     {
       "company": "Elastic",
+      "title": "Senior Site Reliability Engineer - Platform Infrastructure (Networking)",
+      "place": "United States",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8412096&gh_jid=8412096",
+      "date": "2026-11-30T11:50:58-05:00"
+    },
+    {
+      "company": "Elastic",
       "title": "Senior Software Developer - Query Engine, Database Internals - Elasticsearch",
       "place": "Canada",
       "url": "https://jobs.elastic.co/jobs?gh_jid=8174948&gh_jid=8174948",
@@ -10407,16 +10386,9 @@
     {
       "company": "Elastic",
       "title": "Senior Software Engineer - Agent Framework ",
-      "place": "Spain",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8468932&gh_jid=8468932",
-      "date": "2026-12-16T11:45:00-05:00"
-    },
-    {
-      "company": "Elastic",
-      "title": "Senior Software Engineer - Agent Framework ",
-      "place": "United Kingdom",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8495047&gh_jid=8495047",
-      "date": "2026-12-16T11:45:11-05:00"
+      "place": "Portugal",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8495038&gh_jid=8495038",
+      "date": "2026-12-16T11:45:05-05:00"
     },
     {
       "company": "Elastic",
@@ -10428,16 +10400,16 @@
     {
       "company": "Elastic",
       "title": "Senior Software Engineer - Agent Framework ",
-      "place": "Portugal",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8495038&gh_jid=8495038",
-      "date": "2026-12-16T11:45:05-05:00"
+      "place": "United Kingdom",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8495047&gh_jid=8495047",
+      "date": "2026-12-16T11:45:11-05:00"
     },
     {
       "company": "Elastic",
-      "title": "Senior Software Engineer, AI Observability",
+      "title": "Senior Software Engineer - Agent Framework ",
       "place": "Spain",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8468926&gh_jid=8468926",
-      "date": "2026-12-16T11:44:39-05:00"
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8468932&gh_jid=8468932",
+      "date": "2026-12-16T11:45:00-05:00"
     },
     {
       "company": "Elastic",
@@ -10445,6 +10417,13 @@
       "place": "United Kingdom",
       "url": "https://jobs.elastic.co/jobs?gh_jid=8494028&gh_jid=8494028",
       "date": "2026-12-16T11:44:42-05:00"
+    },
+    {
+      "company": "Elastic",
+      "title": "Senior Software Engineer, AI Observability",
+      "place": "Spain",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8468926&gh_jid=8468926",
+      "date": "2026-12-16T11:44:39-05:00"
     },
     {
       "company": "Elastic",
@@ -10456,16 +10435,16 @@
     {
       "company": "Elastic",
       "title": "Senior Software Engineer (Java, Gradle, CI/CD) - Elasticsearch",
-      "place": "United States",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8227060&gh_jid=8227060",
-      "date": "2026-11-04T04:17:55-05:00"
+      "place": "Canada",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8352185&gh_jid=8352185",
+      "date": "2026-11-04T04:17:57-05:00"
     },
     {
       "company": "Elastic",
       "title": "Senior Software Engineer (Java, Gradle, CI/CD) - Elasticsearch",
-      "place": "Canada",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8352185&gh_jid=8352185",
-      "date": "2026-11-04T04:17:57-05:00"
+      "place": "United States",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8227060&gh_jid=8227060",
+      "date": "2026-11-04T04:17:55-05:00"
     },
     {
       "company": "Elastic",
@@ -10491,9 +10470,16 @@
     {
       "company": "Elastic",
       "title": "Senior Software Engineer - Serverless - Platform Control Plane",
-      "place": "United Kingdom",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8274558&gh_jid=8274558",
-      "date": "2026-11-28T14:29:16-05:00"
+      "place": "Greece",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8423011&gh_jid=8423011",
+      "date": "2026-11-28T14:29:25-05:00"
+    },
+    {
+      "company": "Elastic",
+      "title": "Senior Software Engineer - Serverless - Platform Control Plane",
+      "place": "Portugal",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8423010&gh_jid=8423010",
+      "date": "2026-11-28T14:29:23-05:00"
     },
     {
       "company": "Elastic",
@@ -10512,30 +10498,16 @@
     {
       "company": "Elastic",
       "title": "Senior Software Engineer - Serverless - Platform Control Plane",
-      "place": "Greece",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8423011&gh_jid=8423011",
-      "date": "2026-11-28T14:29:25-05:00"
-    },
-    {
-      "company": "Elastic",
-      "title": "Senior Software Engineer - Serverless - Platform Control Plane",
-      "place": "Portugal",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8423010&gh_jid=8423010",
-      "date": "2026-11-28T14:29:23-05:00"
+      "place": "United Kingdom",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8274558&gh_jid=8274558",
+      "date": "2026-11-28T14:29:16-05:00"
     },
     {
       "company": "Elastic",
       "title": "Senior Software Engineer - Storage Engine, Database Internals - Elasticsearch",
-      "place": "United States",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8066491&gh_jid=8066491",
-      "date": "2026-07-20T12:39:27-04:00"
-    },
-    {
-      "company": "Elastic",
-      "title": "Senior Software Engineer - Storage Engine, Database Internals - Elasticsearch",
-      "place": "Portugal",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8418955&gh_jid=8418955",
-      "date": "2026-12-07T08:00:49-05:00"
+      "place": "Poland",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8418954&gh_jid=8418954",
+      "date": "2026-12-07T08:00:16-05:00"
     },
     {
       "company": "Elastic",
@@ -10554,9 +10526,23 @@
     {
       "company": "Elastic",
       "title": "Senior Software Engineer - Storage Engine, Database Internals - Elasticsearch",
-      "place": "Poland",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8418954&gh_jid=8418954",
-      "date": "2026-12-07T08:00:16-05:00"
+      "place": "Hungary",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8418951&gh_jid=8418951",
+      "date": "2026-12-07T07:59:27-05:00"
+    },
+    {
+      "company": "Elastic",
+      "title": "Senior Software Engineer - Storage Engine, Database Internals - Elasticsearch",
+      "place": "Greece",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8418950&gh_jid=8418950",
+      "date": "2026-12-07T07:59:19-05:00"
+    },
+    {
+      "company": "Elastic",
+      "title": "Senior Software Engineer - Storage Engine, Database Internals - Elasticsearch",
+      "place": "United States",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8066491&gh_jid=8066491",
+      "date": "2026-07-20T12:39:27-04:00"
     },
     {
       "company": "Elastic",
@@ -10575,16 +10561,9 @@
     {
       "company": "Elastic",
       "title": "Senior Software Engineer - Storage Engine, Database Internals - Elasticsearch",
-      "place": "Hungary",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8418951&gh_jid=8418951",
-      "date": "2026-12-07T07:59:27-05:00"
-    },
-    {
-      "company": "Elastic",
-      "title": "Senior Software Engineer - Storage Engine, Database Internals - Elasticsearch",
-      "place": "Greece",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8418950&gh_jid=8418950",
-      "date": "2026-12-07T07:59:19-05:00"
+      "place": "Portugal",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8418955&gh_jid=8418955",
+      "date": "2026-12-07T08:00:49-05:00"
     },
     {
       "company": "Elastic",
@@ -10603,44 +10582,9 @@
     {
       "company": "Elastic",
       "title": "Senior Software Engineer - Vector Search - Elasticsearch",
-      "place": "United States",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8406163&gh_jid=8406163",
-      "date": "2026-11-20T12:14:41-05:00"
-    },
-    {
-      "company": "Elastic",
-      "title": "Senior Software Engineer - Vector Search - Elasticsearch",
-      "place": "Norway",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8406167&gh_jid=8406167",
-      "date": "2026-11-20T12:15:36-05:00"
-    },
-    {
-      "company": "Elastic",
-      "title": "Senior Software Engineer - Vector Search - Elasticsearch",
-      "place": "Poland",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8406168&gh_jid=8406168",
-      "date": "2026-11-20T12:15:52-05:00"
-    },
-    {
-      "company": "Elastic",
-      "title": "Senior Software Engineer - Vector Search - Elasticsearch",
-      "place": "Portugal",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8406169&gh_jid=8406169",
-      "date": "2026-11-20T12:16:05-05:00"
-    },
-    {
-      "company": "Elastic",
-      "title": "Senior Software Engineer - Vector Search - Elasticsearch",
-      "place": "Romania",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8406170&gh_jid=8406170",
-      "date": "2026-11-20T12:16:26-05:00"
-    },
-    {
-      "company": "Elastic",
-      "title": "Senior Software Engineer - Vector Search - Elasticsearch",
-      "place": "Spain",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8406171&gh_jid=8406171",
-      "date": "2026-11-20T12:16:40-05:00"
+      "place": "United Kingdom",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8406174&gh_jid=8406174",
+      "date": "2026-11-20T12:17:11-05:00"
     },
     {
       "company": "Elastic",
@@ -10652,9 +10596,37 @@
     {
       "company": "Elastic",
       "title": "Senior Software Engineer - Vector Search - Elasticsearch",
-      "place": "United Kingdom",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8406174&gh_jid=8406174",
-      "date": "2026-11-20T12:17:11-05:00"
+      "place": "Spain",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8406171&gh_jid=8406171",
+      "date": "2026-11-20T12:16:40-05:00"
+    },
+    {
+      "company": "Elastic",
+      "title": "Senior Software Engineer - Vector Search - Elasticsearch",
+      "place": "Romania",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8406170&gh_jid=8406170",
+      "date": "2026-11-20T12:16:26-05:00"
+    },
+    {
+      "company": "Elastic",
+      "title": "Senior Software Engineer - Vector Search - Elasticsearch",
+      "place": "Portugal",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8406169&gh_jid=8406169",
+      "date": "2026-11-20T12:16:05-05:00"
+    },
+    {
+      "company": "Elastic",
+      "title": "Senior Software Engineer - Vector Search - Elasticsearch",
+      "place": "Poland",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8406168&gh_jid=8406168",
+      "date": "2026-11-20T12:15:52-05:00"
+    },
+    {
+      "company": "Elastic",
+      "title": "Senior Software Engineer - Vector Search - Elasticsearch",
+      "place": "Norway",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8406167&gh_jid=8406167",
+      "date": "2026-11-20T12:15:36-05:00"
     },
     {
       "company": "Elastic",
@@ -10676,6 +10648,20 @@
       "place": "Greece",
       "url": "https://jobs.elastic.co/jobs?gh_jid=8406164&gh_jid=8406164",
       "date": "2026-11-20T12:14:51-05:00"
+    },
+    {
+      "company": "Elastic",
+      "title": "Senior Software Engineer - Vector Search - Elasticsearch",
+      "place": "United States",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8406163&gh_jid=8406163",
+      "date": "2026-11-20T12:14:41-05:00"
+    },
+    {
+      "company": "Elastic",
+      "title": "Senior Solution Architect",
+      "place": "United Kingdom",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8509511&gh_jid=8509511",
+      "date": "2026-12-23T06:54:33-05:00"
     },
     {
       "company": "Elastic",
@@ -10708,6 +10694,20 @@
     {
       "company": "Elastic",
       "title": "Senior Solutions Architect",
+      "place": "Delhi, India",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=7621743&gh_jid=7621743",
+      "date": "2026-02-20T02:45:46-05:00"
+    },
+    {
+      "company": "Elastic",
+      "title": "Senior Solutions Architect",
+      "place": "South Africa",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8473408&gh_jid=8473408",
+      "date": "2026-12-11T10:25:56-05:00"
+    },
+    {
+      "company": "Elastic",
+      "title": "Senior Solutions Architect",
       "place": "Germany",
       "url": "https://jobs.elastic.co/jobs?gh_jid=8500543&gh_jid=8500543",
       "date": "2026-12-21T09:09:46-05:00"
@@ -10725,27 +10725,6 @@
       "place": "Mumbai, India",
       "url": "https://jobs.elastic.co/jobs?gh_jid=8111756&gh_jid=8111756",
       "date": "2026-10-05T00:10:17-04:00"
-    },
-    {
-      "company": "Elastic",
-      "title": "Senior Solutions Architect",
-      "place": "South Africa",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8473408&gh_jid=8473408",
-      "date": "2026-12-11T10:25:56-05:00"
-    },
-    {
-      "company": "Elastic",
-      "title": "Senior Solutions Architect",
-      "place": "Delhi, India",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=7621743&gh_jid=7621743",
-      "date": "2026-02-20T02:45:46-05:00"
-    },
-    {
-      "company": "Elastic",
-      "title": "Senior Solutions Architect",
-      "place": "Sydney, Australia",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8377597&gh_jid=8377597",
-      "date": "2026-11-18T03:52:55-05:00"
     },
     {
       "company": "Elastic",
@@ -10820,16 +10799,9 @@
     {
       "company": "Elastic",
       "title": "Site Reliability Engineer - Platform Reliability",
-      "place": "Spain",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8176967&gh_jid=8176967",
-      "date": "2026-09-24T17:25:10-04:00"
-    },
-    {
-      "company": "Elastic",
-      "title": "Site Reliability Engineer - Platform Reliability",
-      "place": "United Kingdom",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8232039&gh_jid=8232039",
-      "date": "2026-09-24T17:25:18-04:00"
+      "place": "Greece",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8232033&gh_jid=8232033",
+      "date": "2026-09-24T17:25:14-04:00"
     },
     {
       "company": "Elastic",
@@ -10841,9 +10813,9 @@
     {
       "company": "Elastic",
       "title": "Site Reliability Engineer - Platform Reliability",
-      "place": "Greece",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8232033&gh_jid=8232033",
-      "date": "2026-09-24T17:25:14-04:00"
+      "place": "Spain",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8176967&gh_jid=8176967",
+      "date": "2026-09-24T17:25:10-04:00"
     },
     {
       "company": "Elastic",
@@ -10854,17 +10826,17 @@
     },
     {
       "company": "Elastic",
+      "title": "Site Reliability Engineer - Platform Reliability",
+      "place": "United Kingdom",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8232039&gh_jid=8232039",
+      "date": "2026-09-24T17:25:18-04:00"
+    },
+    {
+      "company": "Elastic",
       "title": "SLED Enterprise Account Executive - Northern California",
       "place": "United States",
       "url": "https://jobs.elastic.co/jobs?gh_jid=8501597&gh_jid=8501597",
       "date": "2026-12-18T14:07:07-05:00"
-    },
-    {
-      "company": "Elastic",
-      "title": "Software Engineer II - AI Observability ",
-      "place": "Greece",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8446123&gh_jid=8446123",
-      "date": "2026-12-04T06:20:29-05:00"
     },
     {
       "company": "Elastic",
@@ -10882,10 +10854,10 @@
     },
     {
       "company": "Elastic",
-      "title": "Software Engineer II (Go) - Observability - Integrations",
+      "title": "Software Engineer II - AI Observability ",
       "place": "Greece",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8446115&gh_jid=8446115",
-      "date": "2026-12-04T06:11:47-05:00"
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8446123&gh_jid=8446123",
+      "date": "2026-12-04T06:20:29-05:00"
     },
     {
       "company": "Elastic",
@@ -10893,6 +10865,13 @@
       "place": "Spain",
       "url": "https://jobs.elastic.co/jobs?gh_jid=8412112&gh_jid=8412112",
       "date": "2026-12-04T06:09:01-05:00"
+    },
+    {
+      "company": "Elastic",
+      "title": "Software Engineer II (Go) - Observability - Integrations",
+      "place": "Greece",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8446115&gh_jid=8446115",
+      "date": "2026-12-04T06:11:47-05:00"
     },
     {
       "company": "Elastic",
@@ -10911,16 +10890,16 @@
     {
       "company": "Elastic",
       "title": "Software Engineer II - Kibana Platform Security",
-      "place": "Greece",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8501890&gh_jid=8501890",
-      "date": "2026-12-18T14:56:31-05:00"
+      "place": "Portugal",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8501889&gh_jid=8501889",
+      "date": "2026-12-18T14:56:29-05:00"
     },
     {
       "company": "Elastic",
       "title": "Software Engineer II - Kibana Platform Security",
-      "place": "Portugal",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8501889&gh_jid=8501889",
-      "date": "2026-12-18T14:56:29-05:00"
+      "place": "Greece",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8501890&gh_jid=8501890",
+      "date": "2026-12-18T14:56:31-05:00"
     },
     {
       "company": "Elastic",
@@ -10980,14 +10959,7 @@
     },
     {
       "company": "Elastic",
-      "title": "Sr. Solutions Architect, Enterprise East (Presales)",
-      "place": "United States",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8414873&gh_jid=8414873",
-      "date": "2026-11-24T17:15:29-05:00"
-    },
-    {
-      "company": "Elastic",
-      "title": "Sr. Solutions Architect, Enterprise West (Presales)",
+      "title": "Sr. Solutions Architect, Enterprise (Presales)",
       "place": "United States",
       "url": "https://jobs.elastic.co/jobs?gh_jid=8414777&gh_jid=8414777",
       "date": "2026-11-24T17:15:31-05:00"
@@ -11045,15 +11017,15 @@
       "company": "Stripe",
       "title": "Account Executive, AI Sales",
       "place": "San Francisco, CA",
-      "url": "https://stripe.com/jobs/search?gh_jid=8138044",
-      "date": "2026-09-18T13:27:51-04:00"
+      "url": "https://stripe.com/jobs/search?gh_jid=8332467",
+      "date": "2026-11-06T10:32:55-05:00"
     },
     {
       "company": "Stripe",
       "title": "Account Executive, AI Sales",
       "place": "San Francisco, CA",
-      "url": "https://stripe.com/jobs/search?gh_jid=8332467",
-      "date": "2026-11-06T10:32:55-05:00"
+      "url": "https://stripe.com/jobs/search?gh_jid=8138044",
+      "date": "2026-09-18T13:27:51-04:00"
     },
     {
       "company": "Stripe",
@@ -11142,16 +11114,16 @@
     {
       "company": "Stripe",
       "title": "Account Executive, Enterprise (Grower)",
-      "place": "Chicago",
-      "url": "https://stripe.com/jobs/search?gh_jid=8470912",
-      "date": "2026-12-16T17:03:00-05:00"
+      "place": "US-New York, US-Chicago",
+      "url": "https://stripe.com/jobs/search?gh_jid=7993151",
+      "date": "2026-06-09T13:38:22-04:00"
     },
     {
       "company": "Stripe",
       "title": "Account Executive, Enterprise (Grower)",
-      "place": "US-New York, US-Chicago",
-      "url": "https://stripe.com/jobs/search?gh_jid=7993151",
-      "date": "2026-06-09T13:38:22-04:00"
+      "place": "Chicago",
+      "url": "https://stripe.com/jobs/search?gh_jid=8470912",
+      "date": "2026-12-16T17:03:00-05:00"
     },
     {
       "company": "Stripe",
@@ -11652,13 +11624,6 @@
     },
     {
       "company": "Stripe",
-      "title": "Account Executive, SMB Grower (DACH)",
-      "place": "Dublin",
-      "url": "https://stripe.com/jobs/search?gh_jid=8286685",
-      "date": "2026-10-29T10:58:35-04:00"
-    },
-    {
-      "company": "Stripe",
       "title": "Account Executive (SMB Grower, Japan ) ",
       "place": "Tokyo",
       "url": "https://stripe.com/jobs/search?gh_jid=8345657",
@@ -11667,16 +11632,16 @@
     {
       "company": "Stripe",
       "title": "Account Executive, SMB Hunter",
-      "place": "Chicago",
-      "url": "https://stripe.com/jobs/search?gh_jid=8287918",
-      "date": "2026-11-09T14:44:01-05:00"
+      "place": "Sydney Or Mebourne",
+      "url": "https://stripe.com/jobs/search?gh_jid=8330808",
+      "date": "2026-12-02T18:11:05-05:00"
     },
     {
       "company": "Stripe",
       "title": "Account Executive, SMB Hunter",
-      "place": "Sydney Or Mebourne",
-      "url": "https://stripe.com/jobs/search?gh_jid=8330808",
-      "date": "2026-12-02T18:11:05-05:00"
+      "place": "Chicago",
+      "url": "https://stripe.com/jobs/search?gh_jid=8287918",
+      "date": "2026-11-09T14:44:01-05:00"
     },
     {
       "company": "Stripe",
@@ -11821,9 +11786,16 @@
     {
       "company": "Stripe",
       "title": "Account Executive, Velocity Platforms (Hunter)",
-      "place": "Chicago, IL; New York, NY; San Francisco, CA",
-      "url": "https://stripe.com/jobs/search?gh_jid=8267839",
-      "date": "2026-10-19T16:51:46-04:00"
+      "place": "San Francisco, CA",
+      "url": "https://stripe.com/jobs/search?gh_jid=8304841",
+      "date": "2026-10-20T20:39:07-04:00"
+    },
+    {
+      "company": "Stripe",
+      "title": "Account Executive, Velocity Platforms (Hunter)",
+      "place": "Chicago, IL",
+      "url": "https://stripe.com/jobs/search?gh_jid=8267841",
+      "date": "2026-10-19T16:50:22-04:00"
     },
     {
       "company": "Stripe",
@@ -11835,16 +11807,9 @@
     {
       "company": "Stripe",
       "title": "Account Executive, Velocity Platforms (Hunter)",
-      "place": "San Francisco, CA",
-      "url": "https://stripe.com/jobs/search?gh_jid=8304841",
-      "date": "2026-10-20T20:39:07-04:00"
-    },
-    {
-      "company": "Stripe",
-      "title": "Account Executive, Velocity Platforms (Hunter)",
-      "place": "Chicago, IL",
-      "url": "https://stripe.com/jobs/search?gh_jid=8267841",
-      "date": "2026-10-19T16:50:22-04:00"
+      "place": "Chicago, IL; New York, NY; San Francisco, CA",
+      "url": "https://stripe.com/jobs/search?gh_jid=8267839",
+      "date": "2026-10-19T16:51:46-04:00"
     },
     {
       "company": "Stripe",
@@ -12023,13 +11988,6 @@
     },
     {
       "company": "Stripe",
-      "title": "Backend Engineer, Payments Experiences",
-      "place": "Sao Paulo",
-      "url": "https://stripe.com/jobs/search?gh_jid=7895287",
-      "date": "2026-05-26T14:53:32-04:00"
-    },
-    {
-      "company": "Stripe",
       "title": "Backend Engineer, UI Platform",
       "place": "Barcelona, Spain",
       "url": "https://stripe.com/jobs/search?gh_jid=8212319",
@@ -12135,6 +12093,13 @@
     },
     {
       "company": "Stripe",
+      "title": "Commercial Counsel, Bridge",
+      "place": "US-Remote",
+      "url": "https://stripe.com/jobs/search?gh_jid=8335758",
+      "date": "2026-10-30T12:53:11-04:00"
+    },
+    {
+      "company": "Stripe",
       "title": "Communications Manager, APAC",
       "place": "Singapore",
       "url": "https://stripe.com/jobs/search?gh_jid=7684149",
@@ -12146,6 +12111,13 @@
       "place": "Mexico City",
       "url": "https://stripe.com/jobs/search?gh_jid=7967890",
       "date": "2026-07-22T15:16:54-04:00"
+    },
+    {
+      "company": "Stripe",
+      "title": "Contracts Manager, Commercial Legal ",
+      "place": "Chicago, IL ",
+      "url": "https://stripe.com/jobs/search?gh_jid=8498676",
+      "date": "2026-12-22T13:34:04-05:00"
     },
     {
       "company": "Stripe",
@@ -12206,13 +12178,6 @@
     {
       "company": "Stripe",
       "title": "Customer Success Manager",
-      "place": "Paris",
-      "url": "https://stripe.com/jobs/search?gh_jid=8465140",
-      "date": "2026-12-09T11:38:02-05:00"
-    },
-    {
-      "company": "Stripe",
-      "title": "Customer Success Manager",
       "place": "Chicago, IL; Atlanta, GA",
       "url": "https://stripe.com/jobs/search?gh_jid=6558993",
       "date": "2025-02-11T22:23:28-05:00"
@@ -12223,6 +12188,13 @@
       "place": "Sydney",
       "url": "https://stripe.com/jobs/search?gh_jid=8352148",
       "date": "2026-11-11T00:42:55-05:00"
+    },
+    {
+      "company": "Stripe",
+      "title": "Customer Success Manager",
+      "place": "Paris",
+      "url": "https://stripe.com/jobs/search?gh_jid=8465140",
+      "date": "2026-12-09T11:38:02-05:00"
     },
     {
       "company": "Stripe",
@@ -12248,16 +12220,16 @@
     {
       "company": "Stripe",
       "title": "Customer Success Manager (French-speaking)",
-      "place": "Dublin",
-      "url": "https://stripe.com/jobs/search?gh_jid=8469389",
-      "date": "2026-12-09T11:40:27-05:00"
+      "place": "London",
+      "url": "https://stripe.com/jobs/search?gh_jid=8469387",
+      "date": "2026-12-09T11:39:42-05:00"
     },
     {
       "company": "Stripe",
       "title": "Customer Success Manager (French-speaking)",
-      "place": "London",
-      "url": "https://stripe.com/jobs/search?gh_jid=8469387",
-      "date": "2026-12-09T11:39:42-05:00"
+      "place": "Dublin",
+      "url": "https://stripe.com/jobs/search?gh_jid=8469389",
+      "date": "2026-12-09T11:40:27-05:00"
     },
     {
       "company": "Stripe",
@@ -12297,16 +12269,16 @@
     {
       "company": "Stripe",
       "title": "Data Analyst",
-      "place": "US",
-      "url": "https://stripe.com/jobs/search?gh_jid=5601881",
-      "date": "2024-01-09T16:58:15-05:00"
+      "place": "Canada",
+      "url": "https://stripe.com/jobs/search?gh_jid=5416444",
+      "date": "2023-11-01T13:50:50-04:00"
     },
     {
       "company": "Stripe",
       "title": "Data Analyst",
-      "place": "Canada",
-      "url": "https://stripe.com/jobs/search?gh_jid=5416444",
-      "date": "2023-11-01T13:50:50-04:00"
+      "place": "US",
+      "url": "https://stripe.com/jobs/search?gh_jid=5601881",
+      "date": "2024-01-09T16:58:15-05:00"
     },
     {
       "company": "Stripe",
@@ -12374,6 +12346,13 @@
     {
       "company": "Stripe",
       "title": "Deal Strategist",
+      "place": "US Remote",
+      "url": "https://stripe.com/jobs/search?gh_jid=8387814",
+      "date": "2026-12-16T09:55:19-05:00"
+    },
+    {
+      "company": "Stripe",
+      "title": "Deal Strategist",
       "place": "US-Remote",
       "url": "https://stripe.com/jobs/search?gh_jid=7958150",
       "date": "2026-08-05T12:06:17-04:00"
@@ -12384,13 +12363,6 @@
       "place": "Dublin/London",
       "url": "https://stripe.com/jobs/search?gh_jid=8396168",
       "date": "2026-11-19T19:09:17-05:00"
-    },
-    {
-      "company": "Stripe",
-      "title": "Deal Strategist",
-      "place": "US Remote",
-      "url": "https://stripe.com/jobs/search?gh_jid=8387814",
-      "date": "2026-12-16T09:55:19-05:00"
     },
     {
       "company": "Stripe",
@@ -12612,16 +12584,16 @@
     {
       "company": "Stripe",
       "title": "Enterprise Account Executive - Grower",
-      "place": "Auckland, New Zealand",
-      "url": "https://stripe.com/jobs/search?gh_jid=8330789",
-      "date": "2026-11-11T20:56:48-05:00"
+      "place": "Sydney Or Melbourne",
+      "url": "https://stripe.com/jobs/search?gh_jid=8336023",
+      "date": "2026-10-30T01:26:32-04:00"
     },
     {
       "company": "Stripe",
       "title": "Enterprise Account Executive - Grower",
-      "place": "Sydney Or Melbourne",
-      "url": "https://stripe.com/jobs/search?gh_jid=8336023",
-      "date": "2026-10-30T01:26:32-04:00"
+      "place": "Auckland, New Zealand",
+      "url": "https://stripe.com/jobs/search?gh_jid=8330789",
+      "date": "2026-11-11T20:56:48-05:00"
     },
     {
       "company": "Stripe",
@@ -12730,13 +12702,6 @@
     },
     {
       "company": "Stripe",
-      "title": "Executive Advisory Programs Manager",
-      "place": "South San Francisco HQ, New York, Remote US",
-      "url": "https://stripe.com/jobs/search?gh_jid=8190030",
-      "date": "2026-09-10T13:57:34-04:00"
-    },
-    {
-      "company": "Stripe",
       "title": "Executive Briefing Manager",
       "place": "Dublin",
       "url": "https://stripe.com/jobs/search?gh_jid=8430966",
@@ -12800,6 +12765,13 @@
     },
     {
       "company": "Stripe",
+      "title": "Forward-Deployed AI Accelerator (FDA)",
+      "place": "Seattle, San Francisco, Remote",
+      "url": "https://stripe.com/jobs/search?gh_jid=8506653",
+      "date": "2026-12-22T17:46:23-05:00"
+    },
+    {
+      "company": "Stripe",
       "title": "Forward Deployed AI Accelerator, Marketing",
       "place": "Seattle, San Francisco, New York, Chicago, Atlanta, Remote in the US, Canada",
       "url": "https://stripe.com/jobs/search?gh_jid=8395851",
@@ -12843,16 +12815,16 @@
     {
       "company": "Stripe",
       "title": "Fraud Strategist",
-      "place": "London",
-      "url": "https://stripe.com/jobs/search?gh_jid=8477968",
-      "date": "2026-12-16T12:51:25-05:00"
+      "place": "Singapore",
+      "url": "https://stripe.com/jobs/search?gh_jid=8195058",
+      "date": "2026-09-15T22:45:16-04:00"
     },
     {
       "company": "Stripe",
       "title": "Fraud Strategist",
-      "place": "Singapore",
-      "url": "https://stripe.com/jobs/search?gh_jid=8195058",
-      "date": "2026-09-15T22:45:16-04:00"
+      "place": "London",
+      "url": "https://stripe.com/jobs/search?gh_jid=8477968",
+      "date": "2026-12-16T12:51:25-05:00"
     },
     {
       "company": "Stripe",
@@ -12944,13 +12916,6 @@
       "place": "N/A",
       "url": "https://stripe.com/jobs/search?gh_jid=7436086",
       "date": "2025-12-10T20:02:15-05:00"
-    },
-    {
-      "company": "Stripe",
-      "title": "Full Stack Software Engineer, Brazil",
-      "place": "Sao Paulo",
-      "url": "https://stripe.com/jobs/search?gh_jid=7895284",
-      "date": "2026-05-26T14:51:39-04:00"
     },
     {
       "company": "Stripe",
@@ -13305,16 +13270,16 @@
     {
       "company": "Stripe",
       "title": "Integration Engineer",
-      "place": "Mexico City, MX",
-      "url": "https://stripe.com/jobs/search?gh_jid=8203966",
-      "date": "2026-10-08T13:12:58-04:00"
+      "place": "Dublin",
+      "url": "https://stripe.com/jobs/search?gh_jid=8267102",
+      "date": "2026-10-20T10:18:32-04:00"
     },
     {
       "company": "Stripe",
       "title": "Integration Engineer",
-      "place": "Dublin",
-      "url": "https://stripe.com/jobs/search?gh_jid=8267102",
-      "date": "2026-10-20T10:18:32-04:00"
+      "place": "Mexico City, MX",
+      "url": "https://stripe.com/jobs/search?gh_jid=8203966",
+      "date": "2026-10-08T13:12:58-04:00"
     },
     {
       "company": "Stripe",
@@ -13336,13 +13301,6 @@
       "place": "Remote",
       "url": "https://stripe.com/jobs/search?gh_jid=8175647",
       "date": "2026-09-22T17:16:20-04:00"
-    },
-    {
-      "company": "Stripe",
-      "title": "Integration Engineer, Metronome",
-      "place": "Remote",
-      "url": "https://stripe.com/jobs/search?gh_jid=8080454",
-      "date": "2026-08-18T09:25:04-04:00"
     },
     {
       "company": "Stripe",
@@ -13389,9 +13347,9 @@
     {
       "company": "Stripe",
       "title": "Integration Reliability Engineer, Technical Operations",
-      "place": "Toronto",
-      "url": "https://stripe.com/jobs/search?gh_jid=8360332",
-      "date": "2026-11-16T13:42:59-05:00"
+      "place": "Singapore",
+      "url": "https://stripe.com/jobs/search?gh_jid=8282171",
+      "date": "2026-11-12T21:43:56-05:00"
     },
     {
       "company": "Stripe",
@@ -13403,9 +13361,9 @@
     {
       "company": "Stripe",
       "title": "Integration Reliability Engineer, Technical Operations",
-      "place": "Singapore",
-      "url": "https://stripe.com/jobs/search?gh_jid=8282171",
-      "date": "2026-11-12T21:43:56-05:00"
+      "place": "Toronto",
+      "url": "https://stripe.com/jobs/search?gh_jid=8360332",
+      "date": "2026-11-16T13:42:59-05:00"
     },
     {
       "company": "Stripe",
@@ -13634,16 +13592,16 @@
     {
       "company": "Stripe",
       "title": "Manager, Technical Account Management",
-      "place": "Toronto",
-      "url": "https://stripe.com/jobs/search?gh_jid=8154304",
-      "date": "2026-09-04T10:21:01-04:00"
+      "place": "San Francisco or Seattle",
+      "url": "https://stripe.com/jobs/search?gh_jid=8152136",
+      "date": "2026-09-04T15:01:59-04:00"
     },
     {
       "company": "Stripe",
       "title": "Manager, Technical Account Management",
-      "place": "San Francisco or Seattle",
-      "url": "https://stripe.com/jobs/search?gh_jid=8152136",
-      "date": "2026-09-04T15:01:59-04:00"
+      "place": "Toronto",
+      "url": "https://stripe.com/jobs/search?gh_jid=8154304",
+      "date": "2026-09-04T10:21:01-04:00"
     },
     {
       "company": "Stripe",
@@ -13651,6 +13609,13 @@
       "place": "Berlin, Germany ",
       "url": "https://stripe.com/jobs/search?gh_jid=8288541",
       "date": "2026-10-27T09:42:33-04:00"
+    },
+    {
+      "company": "Stripe",
+      "title": "Marketing Operations, Events Program Manager",
+      "place": "San Francisco, New York, Seattle, Chicago, Atlanta, Remote in the US",
+      "url": "https://stripe.com/jobs/search?gh_jid=8501492",
+      "date": "2026-12-23T10:26:35-05:00"
     },
     {
       "company": "Stripe",
@@ -13935,16 +13900,16 @@
     {
       "company": "Stripe",
       "title": "Payments Performance Strategist",
-      "place": "Dublin",
-      "url": "https://stripe.com/jobs/search?gh_jid=8405746",
-      "date": "2026-11-24T07:16:04-05:00"
+      "place": "London",
+      "url": "https://stripe.com/jobs/search?gh_jid=8405752",
+      "date": "2026-11-24T07:01:45-05:00"
     },
     {
       "company": "Stripe",
       "title": "Payments Performance Strategist",
-      "place": "London",
-      "url": "https://stripe.com/jobs/search?gh_jid=8405752",
-      "date": "2026-11-24T07:01:45-05:00"
+      "place": "Dublin",
+      "url": "https://stripe.com/jobs/search?gh_jid=8405746",
+      "date": "2026-11-24T07:16:04-05:00"
     },
     {
       "company": "Stripe",
@@ -13977,7 +13942,7 @@
     {
       "company": "Stripe",
       "title": "People Operations Specialist, Offboarding",
-      "place": "Remote California, USA",
+      "place": "Remote - California, US",
       "url": "https://stripe.com/jobs/search?gh_jid=8438352",
       "date": "2026-12-14T15:55:25-05:00"
     },
@@ -14047,16 +14012,16 @@
     {
       "company": "Stripe",
       "title": "PhD Machine Learning Engineer, Intern",
-      "place": "Toronto",
-      "url": "https://stripe.com/jobs/search?gh_jid=8328664",
-      "date": "2026-10-30T12:19:24-04:00"
+      "place": "San Francisco, New York City, Seattle",
+      "url": "https://stripe.com/jobs/search?gh_jid=8328662",
+      "date": "2026-10-30T12:19:28-04:00"
     },
     {
       "company": "Stripe",
       "title": "PhD Machine Learning Engineer, Intern",
-      "place": "San Francisco, New York City, Seattle",
-      "url": "https://stripe.com/jobs/search?gh_jid=8328662",
-      "date": "2026-10-30T12:19:28-04:00"
+      "place": "Toronto",
+      "url": "https://stripe.com/jobs/search?gh_jid=8328664",
+      "date": "2026-10-30T12:19:24-04:00"
     },
     {
       "company": "Stripe",
@@ -14124,16 +14089,16 @@
     {
       "company": "Stripe",
       "title": "Product Design Intern",
-      "place": "Toronto",
-      "url": "https://stripe.com/jobs/search?gh_jid=8332683",
-      "date": "2026-11-05T18:57:43-05:00"
+      "place": "San Francisco, Seattle, New York City",
+      "url": "https://stripe.com/jobs/search?gh_jid=8332681",
+      "date": "2026-11-05T18:57:20-05:00"
     },
     {
       "company": "Stripe",
       "title": "Product Design Intern",
-      "place": "San Francisco, Seattle, New York City",
-      "url": "https://stripe.com/jobs/search?gh_jid=8332681",
-      "date": "2026-11-05T18:57:20-05:00"
+      "place": "Toronto",
+      "url": "https://stripe.com/jobs/search?gh_jid=8332683",
+      "date": "2026-11-05T18:57:43-05:00"
     },
     {
       "company": "Stripe",
@@ -14271,16 +14236,16 @@
     {
       "company": "Stripe",
       "title": "Product Manager, Payment Methods, EMEA",
-      "place": "Dublin",
-      "url": "https://stripe.com/jobs/search?gh_jid=8406995",
-      "date": "2026-11-20T14:53:56-05:00"
+      "place": "London",
+      "url": "https://stripe.com/jobs/search?gh_jid=8384780",
+      "date": "2026-11-20T14:52:23-05:00"
     },
     {
       "company": "Stripe",
       "title": "Product Manager, Payment Methods, EMEA",
-      "place": "London",
-      "url": "https://stripe.com/jobs/search?gh_jid=8384780",
-      "date": "2026-11-20T14:52:23-05:00"
+      "place": "Dublin",
+      "url": "https://stripe.com/jobs/search?gh_jid=8406995",
+      "date": "2026-11-20T14:53:56-05:00"
     },
     {
       "company": "Stripe",
@@ -14376,16 +14341,16 @@
     {
       "company": "Stripe",
       "title": "Product Operations Manager",
-      "place": "US Remote",
-      "url": "https://stripe.com/jobs/search?gh_jid=8315943",
-      "date": "2026-11-09T16:13:52-05:00"
+      "place": "NYC, SF, Seattle, US",
+      "url": "https://stripe.com/jobs/search?gh_jid=8435342",
+      "date": "2026-12-01T18:19:19-05:00"
     },
     {
       "company": "Stripe",
       "title": "Product Operations Manager",
-      "place": "NYC, SF, Seattle, US",
-      "url": "https://stripe.com/jobs/search?gh_jid=8435342",
-      "date": "2026-12-01T18:19:19-05:00"
+      "place": "US Remote",
+      "url": "https://stripe.com/jobs/search?gh_jid=8315943",
+      "date": "2026-11-09T16:13:52-05:00"
     },
     {
       "company": "Stripe",
@@ -14449,13 +14414,6 @@
       "place": "Canada",
       "url": "https://stripe.com/jobs/search?gh_jid=8283778",
       "date": "2026-11-09T18:28:56-05:00"
-    },
-    {
-      "company": "Stripe",
-      "title": "Program Manager, Card Network Office (Card Networks)",
-      "place": "US-SF, US-NYC, US-Seattle, US-Remote",
-      "url": "https://stripe.com/jobs/search?gh_jid=8081754",
-      "date": "2026-07-27T12:31:09-04:00"
     },
     {
       "company": "Stripe",
@@ -14564,20 +14522,6 @@
     },
     {
       "company": "Stripe",
-      "title": "Renewals Specialist",
-      "place": "Chicago",
-      "url": "https://stripe.com/jobs/search?gh_jid=8210218",
-      "date": "2026-11-03T15:27:00-05:00"
-    },
-    {
-      "company": "Stripe",
-      "title": "Revenue and Go-to-Market Accounting Lead ",
-      "place": "Seattle, San Francisco, New York ",
-      "url": "https://stripe.com/jobs/search?gh_jid=8350920",
-      "date": "2026-11-05T16:15:42-05:00"
-    },
-    {
-      "company": "Stripe",
       "title": "Risk Operations Analyst",
       "place": "Chicago, Atlanta, US-Remote, Toro",
       "url": "https://stripe.com/jobs/search?gh_jid=8175824",
@@ -14617,13 +14561,6 @@
       "place": "US-Remote; US-Chicago; US-Atlanta; CA-Toronto; CA-Remote",
       "url": "https://stripe.com/jobs/search?gh_jid=8326098",
       "date": "2026-11-11T16:33:03-05:00"
-    },
-    {
-      "company": "Stripe",
-      "title": "SaaS Platform and AI Partner Marketing Lead",
-      "place": "San Francisco, New York, Seattle, Chicago, Atlanta, Remote in the US",
-      "url": "https://stripe.com/jobs/search?gh_jid=8248507",
-      "date": "2026-10-05T17:23:23-04:00"
     },
     {
       "company": "Stripe",
@@ -14690,10 +14627,10 @@
     },
     {
       "company": "Stripe",
-      "title": "Sales Manager, AI Startups - Grower",
-      "place": "San Francisco",
-      "url": "https://stripe.com/jobs/search?gh_jid=8458010",
-      "date": "2026-12-10T00:51:58-05:00"
+      "title": "Sales Manager, Billing",
+      "place": "San Francisco, New York, Seattle, Chicago, Atlanta, Remote in the US",
+      "url": "https://stripe.com/jobs/search?gh_jid=8326189",
+      "date": "2026-10-29T15:28:26-04:00"
     },
     {
       "company": "Stripe",
@@ -14701,13 +14638,6 @@
       "place": "New York, San Francisco, Chicago, Seattle",
       "url": "https://stripe.com/jobs/search?gh_jid=8156998",
       "date": "2026-08-27T11:17:45-04:00"
-    },
-    {
-      "company": "Stripe",
-      "title": "Sales Manager, Billing",
-      "place": "San Francisco, New York, Seattle, Chicago, Atlanta, Remote in the US",
-      "url": "https://stripe.com/jobs/search?gh_jid=8326189",
-      "date": "2026-10-29T15:28:26-04:00"
     },
     {
       "company": "Stripe",
@@ -14806,6 +14736,13 @@
       "place": "London",
       "url": "https://stripe.com/jobs/search?gh_jid=8476316",
       "date": "2026-12-16T06:05:26-05:00"
+    },
+    {
+      "company": "Stripe",
+      "title": "Sales Manager, Velocity Platforms, Hunter",
+      "place": "Chicago, IL",
+      "url": "https://stripe.com/jobs/search?gh_jid=8348606",
+      "date": "2026-12-22T23:51:41-05:00"
     },
     {
       "company": "Stripe",
@@ -14943,16 +14880,16 @@
     {
       "company": "Stripe",
       "title": "Senior Staff Product Manager, Risk",
-      "place": "London",
-      "url": "https://stripe.com/jobs/search?gh_jid=8273741",
-      "date": "2026-10-12T07:48:19-04:00"
+      "place": "Dublin",
+      "url": "https://stripe.com/jobs/search?gh_jid=8264005",
+      "date": "2026-10-12T07:43:09-04:00"
     },
     {
       "company": "Stripe",
       "title": "Senior Staff Product Manager, Risk",
-      "place": "Dublin",
-      "url": "https://stripe.com/jobs/search?gh_jid=8264005",
-      "date": "2026-10-12T07:43:09-04:00"
+      "place": "London",
+      "url": "https://stripe.com/jobs/search?gh_jid=8273741",
+      "date": "2026-10-12T07:48:19-04:00"
     },
     {
       "company": "Stripe",
@@ -15034,16 +14971,16 @@
     {
       "company": "Stripe",
       "title": "Software Engineer, Intern",
-      "place": "Singapore",
-      "url": "https://stripe.com/jobs/search?gh_jid=8130883",
-      "date": "2026-09-07T01:44:20-04:00"
+      "place": "London",
+      "url": "https://stripe.com/jobs/search?gh_jid=8130867",
+      "date": "2026-08-31T18:30:38-04:00"
     },
     {
       "company": "Stripe",
       "title": "Software Engineer, Intern",
-      "place": "London",
-      "url": "https://stripe.com/jobs/search?gh_jid=8130867",
-      "date": "2026-08-31T18:30:38-04:00"
+      "place": "Singapore",
+      "url": "https://stripe.com/jobs/search?gh_jid=8130883",
+      "date": "2026-09-07T01:44:20-04:00"
     },
     {
       "company": "Stripe",
@@ -15090,16 +15027,9 @@
     {
       "company": "Stripe",
       "title": "Software Engineer, New Grad",
-      "place": "Dublin",
-      "url": "https://stripe.com/jobs/search?gh_jid=8130881",
-      "date": "2026-08-31T19:07:03-04:00"
-    },
-    {
-      "company": "Stripe",
-      "title": "Software Engineer, New Grad",
-      "place": "Bucharest",
-      "url": "https://stripe.com/jobs/search?gh_jid=8130922",
-      "date": "2026-08-31T19:03:34-04:00"
+      "place": "San Francisco, Seattle, New York",
+      "url": "https://stripe.com/jobs/search?gh_jid=8128744",
+      "date": "2026-08-31T18:22:27-04:00"
     },
     {
       "company": "Stripe",
@@ -15111,16 +15041,23 @@
     {
       "company": "Stripe",
       "title": "Software Engineer, New Grad",
-      "place": "San Francisco, Seattle, New York",
-      "url": "https://stripe.com/jobs/search?gh_jid=8128744",
-      "date": "2026-08-31T18:22:27-04:00"
+      "place": "Toronto",
+      "url": "https://stripe.com/jobs/search?gh_jid=8157838",
+      "date": "2026-08-31T19:16:04-04:00"
     },
     {
       "company": "Stripe",
       "title": "Software Engineer, New Grad",
-      "place": "Toronto",
-      "url": "https://stripe.com/jobs/search?gh_jid=8157838",
-      "date": "2026-08-31T19:16:04-04:00"
+      "place": "Dublin",
+      "url": "https://stripe.com/jobs/search?gh_jid=8130881",
+      "date": "2026-08-31T19:07:03-04:00"
+    },
+    {
+      "company": "Stripe",
+      "title": "Software Engineer, New Grad",
+      "place": "Bucharest",
+      "url": "https://stripe.com/jobs/search?gh_jid=8130922",
+      "date": "2026-08-31T19:03:34-04:00"
     },
     {
       "company": "Stripe",
@@ -15447,16 +15384,16 @@
     {
       "company": "Stripe",
       "title": "Specialist Solutions Architect, Tax",
-      "place": "AMER",
-      "url": "https://stripe.com/jobs/search?gh_jid=8331459",
-      "date": "2026-12-02T12:20:00-05:00"
+      "place": "Chicago, Atlanta, Remote",
+      "url": "https://stripe.com/jobs/search?gh_jid=8090244",
+      "date": "2026-07-30T09:53:19-04:00"
     },
     {
       "company": "Stripe",
       "title": "Specialist Solutions Architect, Tax",
-      "place": "Chicago, Atlanta, Remote",
-      "url": "https://stripe.com/jobs/search?gh_jid=8090244",
-      "date": "2026-07-30T09:53:19-04:00"
+      "place": "AMER",
+      "url": "https://stripe.com/jobs/search?gh_jid=8331459",
+      "date": "2026-12-02T12:20:00-05:00"
     },
     {
       "company": "Stripe",
@@ -15706,9 +15643,9 @@
     {
       "company": "Stripe",
       "title": "Staff Security Engineer, Abuse Control",
-      "place": "London",
-      "url": "https://stripe.com/jobs/search?gh_jid=8211180",
-      "date": "2026-09-17T11:41:16-04:00"
+      "place": "Berlin",
+      "url": "https://stripe.com/jobs/search?gh_jid=8356916",
+      "date": "2026-11-05T15:46:38-05:00"
     },
     {
       "company": "Stripe",
@@ -15720,9 +15657,9 @@
     {
       "company": "Stripe",
       "title": "Staff Security Engineer, Abuse Control",
-      "place": "Bucharest",
-      "url": "https://stripe.com/jobs/search?gh_jid=8356912",
-      "date": "2026-11-05T15:46:02-05:00"
+      "place": "London",
+      "url": "https://stripe.com/jobs/search?gh_jid=8211180",
+      "date": "2026-09-17T11:41:16-04:00"
     },
     {
       "company": "Stripe",
@@ -15734,9 +15671,9 @@
     {
       "company": "Stripe",
       "title": "Staff Security Engineer, Abuse Control",
-      "place": "Berlin",
-      "url": "https://stripe.com/jobs/search?gh_jid=8356916",
-      "date": "2026-11-05T15:46:38-05:00"
+      "place": "Bucharest",
+      "url": "https://stripe.com/jobs/search?gh_jid=8356912",
+      "date": "2026-11-05T15:46:02-05:00"
     },
     {
       "company": "Stripe",
@@ -15895,16 +15832,16 @@
     {
       "company": "Stripe",
       "title": "Strategy and Analytics Business Partner",
-      "place": "Dublin, Ireland",
-      "url": "https://stripe.com/jobs/search?gh_jid=8326579",
-      "date": "2026-11-04T06:57:19-05:00"
+      "place": "Bengaluru",
+      "url": "https://stripe.com/jobs/search?gh_jid=7813411",
+      "date": "2026-04-30T09:21:49-04:00"
     },
     {
       "company": "Stripe",
       "title": "Strategy and Analytics Business Partner",
-      "place": "Bengaluru",
-      "url": "https://stripe.com/jobs/search?gh_jid=7813411",
-      "date": "2026-04-30T09:21:49-04:00"
+      "place": "Dublin, Ireland",
+      "url": "https://stripe.com/jobs/search?gh_jid=8326579",
+      "date": "2026-11-04T06:57:19-05:00"
     },
     {
       "company": "Stripe",
@@ -15951,16 +15888,16 @@
     {
       "company": "Stripe",
       "title": "Technical Account Manager",
-      "place": "San Francisco",
-      "url": "https://stripe.com/jobs/search?gh_jid=8160699",
-      "date": "2026-09-23T11:59:16-04:00"
+      "place": "Sydney",
+      "url": "https://stripe.com/jobs/search?gh_jid=8384777",
+      "date": "2026-12-15T21:52:38-05:00"
     },
     {
       "company": "Stripe",
       "title": "Technical Account Manager",
-      "place": "Sydney",
-      "url": "https://stripe.com/jobs/search?gh_jid=8384777",
-      "date": "2026-12-15T21:52:38-05:00"
+      "place": "San Francisco",
+      "url": "https://stripe.com/jobs/search?gh_jid=8160699",
+      "date": "2026-09-23T11:59:16-04:00"
     },
     {
       "company": "Stripe",
@@ -16070,13 +16007,6 @@
     {
       "company": "Stripe",
       "title": "Technical Solutions Engineer",
-      "place": "Remote - US",
-      "url": "https://stripe.com/jobs/search?gh_jid=7917880",
-      "date": "2026-11-18T09:31:48-05:00"
-    },
-    {
-      "company": "Stripe",
-      "title": "Technical Solutions Engineer",
       "place": "Singapore",
       "url": "https://stripe.com/jobs/search?gh_jid=8368656",
       "date": "2026-11-13T05:16:09-05:00"
@@ -16084,16 +16014,23 @@
     {
       "company": "Stripe",
       "title": "Technical Solutions Engineer",
-      "place": "Chicago, IL, Seattle, WA",
-      "url": "https://stripe.com/jobs/search?gh_jid=7919030",
-      "date": "2026-05-14T21:34:53-04:00"
+      "place": "Seattle, WA, Remote-US",
+      "url": "https://stripe.com/jobs/search?gh_jid=7377101",
+      "date": "2025-11-24T14:44:45-05:00"
     },
     {
       "company": "Stripe",
       "title": "Technical Solutions Engineer",
-      "place": "Seattle, WA, Remote-US",
-      "url": "https://stripe.com/jobs/search?gh_jid=7377101",
-      "date": "2025-11-24T14:44:45-05:00"
+      "place": "Remote - US",
+      "url": "https://stripe.com/jobs/search?gh_jid=7917880",
+      "date": "2026-11-18T09:31:48-05:00"
+    },
+    {
+      "company": "Stripe",
+      "title": "Technical Solutions Engineer",
+      "place": "Chicago, IL, Seattle, WA",
+      "url": "https://stripe.com/jobs/search?gh_jid=7919030",
+      "date": "2026-05-14T21:34:53-04:00"
     },
     {
       "company": "Stripe",
